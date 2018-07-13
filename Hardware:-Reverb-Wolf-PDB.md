@@ -25,3 +25,33 @@ The Wolf PDB is designed for the Reverb frame and mounts to the upper main plate
 Although it is something we haven't directly tried, it should be possible to adapt the Wolf PDB to mount in many other frames. To help you in making a decision as to whether this might work for you we have provided the physical outline of the board in DXF format. You should be able to print this out and test the fit.
 
 [Wolf DXF Outline](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/Wolf_Outline.zip)
+
+**Warning**: Because the PDB sits flush with the carbon plate on a Reverb the USB port is located close to the frame. We have found that in some rare cases certain USB cables have too much plastic around their connector to be inserted cleanly in to the Wolf PDB when it is mounted. Please take care and don't force anything! If you are in doubt, please try to find a USB cable which has less plastic around the connector.
+
+## Power
+
+The Wolf PDB has dual cascading switching and linear regulators to clean up the noisy power coming from the input so that you get the very best performance from your camera and video transmitter.
+
+The 3S to 6S Lipo input feeds a 7.5V regulator with a 2.5A capacity. This in turn feeds a 5V regulator with a 1.5A capacity. In out testing this is more than enough to power any standard FPV camera and video transmitter, as well as a GPS. We do not recommend powering extra devices from the PDB as you are at risk of overloading the regulators, this includes cameras such as the Runcam Split series which have high current requirements.
+
+If you would like to ease the load on the 5V regulator and create some more headroom we recommend running an HV video transmitter from the 7.5V rail.
+
+## Wiring and Connections
+
+The Wolf PDB has a single connector for connection to your flight controller and ships with a pigtail which allows plug and play operation with KISS V1 and V2 flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
+
+### KISS Pinout
+![Wolf PDB KISS Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_KISS_Pinout.jpg)
+
+### Betaflight Pinout
+![Wolf PDB Betaflight Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_BF_Pinout.jpg)
+
+## Microphone
+The Wolf PDB is shipped with an electret microphone in the kit. This can be directly soldered to the pads at the front of the PDB, however the connection is sensitive to polarity. Please be sure to match the plus symbol on the microphone with the one on the PDB.
+
+For the best audio performance it is highly recommended that you block the microphone from direct airflow. The preferred way to do this is by using a piece of open cell foam. Another method is to use one of the red plastic caps which commonly come as protective packaging on SMA connectors.
+
+When the microphone is soldered to the PDB it should hang slightly below the PCB. This works perfectly well in the Reverb because of our split main plate design. If you are installing in another frame you can relocate the microphone somewhere more convenient using some short wires.
+
+## Camera Control
+For classic camera control the Wolf PDB has a dedicated true analog output. This allows you to control the OSD embedded in your camera and change camera settings in the field. We have also included a serial port specifically for the newer generation of camera with digital control. This includes controlling recording of the Runcam Split as well as many other camera via the Runcam control adapter.
