@@ -7,18 +7,18 @@ Hardware <br />
 Firmware <br />
 
 * **[General Settings](https://github.com/ImpulseRC/OSD/wiki/Firmware:-General-Settings)** <br />
-* **Video Transmitter**
-* **Battery**
-* **RSSI**
-* **Camera**
-* **GPS**
-* **Advanced**
+* **[Video Transmitter](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Video-Transmitter)**
+* **[Battery](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Battery)**
+* **[RSSI](https://github.com/ImpulseRC/OSD/wiki/Firmware:-RSSI)**
+* **[Camera](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Camera)**
+* **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
+* **[Advanced](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced)**
 
 Config Tool GUI
 
-* **Install**
-* **Screen Designer**
-* **Fonts**
-* **Flashing**
-* **Backup/Restore**
-* **Activation**
+* **[Install](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Install)**
+* **[Screen Designer](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Screen-Designer)**
+* **[Fonts](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Fonts)**
+* **[Flashing](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Flashing)**
+* **[Backup/Restore](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Backup-Restore)**
+* **[Activation](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Activation)**
