@@ -28,6 +28,16 @@ Although it is something we haven't directly tried, it should be possible to ada
 
 **Warning**: Because the PDB sits flush with the carbon plate on a Reverb the USB port is located close to the frame. We have found that in some rare cases certain USB cables have too much plastic around their connector to be inserted cleanly in to the Wolf PDB when it is mounted. Please take care and don't force anything! If you are in doubt, please try to find a USB cable which has less plastic around the connector.
 
+## Wiring and Connections
+
+The Wolf PDB has a single connector for communication with your flight controller and ships with a pigtail which allows plug and play operation with KISS V1 and V2 flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
+
+### KISS Pinout
+![Wolf PDB KISS Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_KISS_Pinout.jpg)
+
+### Betaflight Pinout
+![Wolf PDB Betaflight Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_BF_Pinout.jpg)
+
 ## Power
 
 The Wolf PDB has dual cascading switching and linear regulators to clean up the noisy power coming from the input so that you get the very best performance from your camera and video transmitter.
@@ -39,16 +49,6 @@ If you would like to ease the load on the 5V regulator and create some more head
 We strongly recommend that you power your VTX from the power outputs on the PDB, as well as also powering your camera directly from the dedicated camera power outputs on the PDB. Trying to power your video transmitter from Lipo power or powering your camera from the 5V output of your video transmitter can give undesirable results in certain situations.
 
 If you experience slight video noise under throttle when running a 5V video transmitter you can power both your camera and video transmitter from the same 5V pads on the PCB rather than using their own separate 5V and ground pads.
-
-## Wiring and Connections
-
-The Wolf PDB has a single connector for connection to your flight controller and ships with a pigtail which allows plug and play operation with KISS V1 and V2 flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
-
-### KISS Pinout
-![Wolf PDB KISS Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_KISS_Pinout.jpg)
-
-### Betaflight Pinout
-![Wolf PDB Betaflight Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_BF_Pinout.jpg)
 
 ## Microphone
 The Wolf PDB is shipped with an electret microphone in the kit. This can be directly soldered to the pads at the front of the PDB, however the connection is sensitive to polarity. Please be sure to match the plus symbol on the microphone with the one on the PDB.
