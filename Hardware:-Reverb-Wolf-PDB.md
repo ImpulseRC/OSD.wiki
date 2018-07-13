@@ -32,7 +32,7 @@ Although it is something we haven't directly tried, it should be possible to ada
 
 The Wolf PDB has a single connector for communication with your flight controller and ships with a pigtail which allows plug and play operation with KISS V1 and V2 flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
 
-The flight controller is automatically detected and configured no interaction or settings are required to determine the type connected. 
+The flight controller is automatically detected and configured, no interaction or settings are required to determine the type connected. 
 
 ### KISS Pinout
 ![Wolf PDB KISS Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_KISS_Pinout.jpg)
@@ -67,7 +67,7 @@ We have also included a serial port specifically for the newer generation of cam
 ## Video Transmitter Control
 To get the full video transmitter control features of ImpulseOSD it's important to connect your Unify SmartAudio or Tramp Telemetry wire directly to the PDB and not to your flight controller!
 
-Please connect your video transmitter control wire to the TX pad of the dedicated VTX serial port on the PDB. The video transmitter is automatically detected and configured no interaction or settings are required to determine the type connected.
+Please connect your video transmitter control wire to the TX pad of the dedicated VTX serial port on the PDB. The video transmitter is automatically detected and configured, no interaction or settings are required to determine the type connected.
 
 ## GPS Connection
 The Wolf PDB has a comprehensive set of GPS enabled features that work across both KISS and Betaflight.
