@@ -58,16 +58,20 @@ For the best audio performance it is highly recommended that you block the micro
 When the microphone is soldered to the PDB it should hang slightly below the PCB. This works perfectly well in the Reverb because of our split main plate design. If you are installing in another frame you can relocate the microphone somewhere more convenient using some short wires.
 
 ## Camera Control
-For classic camera control the Wolf PDB has a dedicated true analog output. This allows you to control the OSD embedded in your camera and change camera settings in the field. We have also included a serial port specifically for the newer generation of camera with digital control. This includes controlling recording of the Runcam Split as well as many other camera via the Runcam control adapter.
+For classic camera control the Wolf PDB has a dedicated true analog output. This allows you to control the OSD embedded in your camera and change camera settings in the field.
+
+We have also included a serial port specifically for the newer generation of camera with digital control. This includes controlling recording of the Runcam Split as well as many other camera via the Runcam control adapter.
 
 ## Video Transmitter Control
-To get the full video transmitter control features of ImpulseOSD it's important to connect your Unify SmartAudio or Tramp Telemetry wire directly to the PDB and not to your flight controller! Please connect your video transmitter control wire to the TX pad of the dedicated VTX serial port on the PDB.
+To get the full video transmitter control features of ImpulseOSD it's important to connect your Unify SmartAudio or Tramp Telemetry wire directly to the PDB and not to your flight controller!
+
+Please connect your video transmitter control wire to the TX pad of the dedicated VTX serial port on the PDB.
 
 ## GPS Connection
 The Wolf PDB has a comprehensive set of GPS enabled features that work across both KISS and Betaflight.
 
 Given that KISS flight controllers have no native GPS support you should connect your GPS directly to the Wolf PDB.
 
-For Betaflight boards you can connect the GPS either directly to the PDB or to your flight controller. The Wolf PDB will intelligently detect your configuration and display GPS data as usual. If you are not using any specific GPS enabled flight modes we strongly recommend that you connect the GPS to your PDB, this will enable the best performance of the OSD features as well as remove any extra load from your flight controller.
+For Betaflight boards you can connect the GPS either directly to the PDB or to your flight controller. The Wolf PDB will intelligently detect your configuration and display GPS data as usual. If you are not using any specific GPS enabled flight modes we strongly recommend that you connect the GPS to your PDB, this will enable the best performance of the OSD features as well as remove any extra processing load from your flight controller.
 
-The Wolf PDB also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working with a Magnetometer connected.
+The Wolf PDB also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working without a Magnetometer connected.
