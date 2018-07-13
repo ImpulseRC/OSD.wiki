@@ -36,6 +36,10 @@ The 3S to 6S Lipo input feeds a 7.5V regulator with a 2.5A capacity. This in tur
 
 If you would like to ease the load on the 5V regulator and create some more headroom we recommend running an HV video transmitter from the 7.5V rail.
 
+We strongly recommend that you power your VTX from the power outputs on the PDB, as well as also powering your camera directly from the dedicated camera power outputs on the PDB. Trying to power your video transmitter from Lipo power or powering your camera from the 5V output of your video transmitter can give undesirable results in certain situations.
+
+If you experience slight video noise under throttle when running a 5V video transmitter you can power both your camera and video transmitter from the same 5V pads on the PCB rather than using their own separate 5V and ground pads.
+
 ## Wiring and Connections
 
 The Wolf PDB has a single connector for connection to your flight controller and ships with a pigtail which allows plug and play operation with KISS V1 and V2 flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
