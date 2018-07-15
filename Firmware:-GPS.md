@@ -20,4 +20,27 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **BACK:** Go back to Main Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
 # Magnetometer support
-Will follow up soon with Magnetometer manual.
+Setting up the magnetometer requires a calibration, and a manual correction using the magnetic declination parameters. If you choose to connect your magnetometer we strongly recommend that you double check it is pointing the right way no matter how you turn your quad.
+
+# Magnetometer Step 1: Configure tilt correction
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **GPS** and finally **MAGNETOMETER**.
+
+If you have followed our suggestion to mount the GPS (including the magnetometer) on to of you GoPro camera mount, it is probably tilted by 30 or 40 degrees depending on what camera mount you are using. Magnetometers are sensitive against tilt and need to be corrected for that. ImpulseOSD needs to know at what angle you have your magnetometer tilted, so please enter the value under **TILT CORRECTION**. Default is 30 degrees. If you mounted it parallel to your FC, enter 0 degrees.
+
+# Magnetometer Step 2: Calibration
+For the calibration to work, you must activate the Accelerometer on your KISS/BF FC. For KISS simply put Level mode on an AUX channel (even if your radio does not use the AUX channel or you never plan to use it). For BF activate the Accelerometer in the configurator.
+
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **GPS** and finally **MAGNETOMETER**.
+
+Roll right on **MAGNETOMETER CALIBRATION** and turn your quad slowly multiple times around all 3 axes: Roll, Pitch and Yaw. You have 30 seconds to complete the calibration.
+
+# Magnetometer Step 3: Magnetic declination and offset correction
+Now that the tilt correction and calibration is set properly, we need to double check if the magnetometer displays the correct heading. Move your quad to an area with little magnetic distortions (go out in a field) and align it on the ground to a certain heading (e.g. 0 degrees or 180 degrees) using the compass app on your phone or any other compass you trust.
+
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **GPS** and finally **MAGNETOMETER**.
+
+On the bottom of the screen it will show the current heading under **COMPASS RAW DEGREES**. You can use this as an aid to correct the compass offset. Use the **MAGNET DECL.** adjustments to correct the heading value so it corresponds with your reference compass (e.g. phone compass app). The upper adjustment is a course adjustment, the lower a fine adjustment.
+
+Once you have aligned the magnetometer, turn your quad to a different heading and double check again with your reference compass.
+
+Your first flight should not be very far unless you are sure the arrow always points toward your takeoff spot (fly around the spot in a larger circle).
