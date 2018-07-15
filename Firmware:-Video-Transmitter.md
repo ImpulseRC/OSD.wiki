@@ -2,7 +2,7 @@
 
 ImpulseOSD is fluent in Tramp Telemetry as well as SmartAudio - just like your KISS or BF FC. You can change channels, select different power levels, wake your VTX out of pit mode with PIT BOOT and monitor your VTX status. ImpulseOSD makes sure your VTX operates at the channel/band/power you have selected and stays in communication with your VTX. IRC Wand users have special options to give the wand priority over the OSD - so the OSD does not override the channel you had previously selected with the wand.
 
-**ATTENTION:** We strongly recommend to connect your VTX to your ImpulseOSD hardware instead of your FC to take full advantage of all features available in ImpulseOSD (such as **PIT BOOT** and **BEACON MODE**) - and last but not least for best video quality.
+**ATTENTION:** We strongly recommend to connect your VTX Telemetry/SmartAudio to your ImpulseOSD hardware instead of your FC to take full advantage of all features available in ImpulseOSD (such as **PIT BOOT** and **BEACON MODE**) - and last but not least for best video quality.
 
 # Auto VTX detection
 
