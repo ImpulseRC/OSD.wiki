@@ -10,7 +10,7 @@ We would first advise that you read through the Hardware page for your device to
 
 You can also check the excellent connection diagram from Philipp Seidel.
 
-* [Philipp Seidel: Wolf Connection Diagram](https://blog.seidel-philipp.de/impulserc-impulseosd-wolf-pdb-flyduino-kiss-fc-v2-anschlussplan-wiringplan/)
+* [Philipp Seidel: Wolf Connection Diagram](https://blog.seidel-philipp.de/wp-content/uploads/2018/07/ImpulseRC_ImpulseOSD_Wolf_PDB_OSD_KISS_Anschlussplan_Wiringplan.jpg)
 
 # Step 2: Configuring
 Download and install the desktop Config Tool and connect your device to configure settings.
