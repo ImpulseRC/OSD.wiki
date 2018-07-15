@@ -10,7 +10,7 @@ Firmware <br />
 * **[Video Transmitter](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Video-Transmitter)**
 * **[Battery](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Battery)**
 * **[RSSI](https://github.com/ImpulseRC/OSD/wiki/Firmware:-RSSI)**
-* **[Camera](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Camera)**
+* **[Camera control](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Camera)**
 * **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[Advanced](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced)**
 
