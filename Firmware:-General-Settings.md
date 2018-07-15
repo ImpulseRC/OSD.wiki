@@ -11,5 +11,5 @@
   * Use yaw left or right to decrease/increase in smaller steps (10th of a "roll" step).
 
 **4. Quick battery select**
-  * Hold yaw right. Use roll to switch between battery sizes.Use pitch to increase/decrease battery sizes.
+  * Hold yaw right. Use roll to switch between battery sizes. Use pitch to increase/decrease battery sizes.
 
