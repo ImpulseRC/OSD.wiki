@@ -8,6 +8,7 @@ Hardware <br />
 Firmware <br />
 
 * **[General Navigation](https://github.com/ImpulseRC/OSD/wiki/Firmware:-General-Settings)** <br />
+* **[Basic Setup](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Basic-setup)** <br />
 * **[OSD labels/items](https://github.com/ImpulseRC/OSD/wiki/Firmware:-OSD-labels-and-items)** <br />
 * **[Video Transmitter](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Video-Transmitter)**
 * **[Battery](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Battery)**
