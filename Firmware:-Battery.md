@@ -5,6 +5,8 @@ Once the battery warning is configured, ImpulseOSD will warn you with a flashing
 
 **NOTE:** Battery monitoring is turned off by default and must be configured first. The correct battery size must be chosen for the battery warning to work properly. Monitoring mAh should always be the preference while voltage should only be the backup (in case one or more cells in your battery have failed).
 
+BF users: Even if you are using KISS ESCs (or BlHeli32), ImpulseOSD will use the internal current sensor by default. To force ESC sensor usage, adjust the **CURRENT SENSOR** setting as described below.
+
 # Battery menu
 Hold yaw left form more than two seconds while disarmed to enter the Main Menu. Select **BATTERY** from the Main Menu.
    * **SELECT BATTERY:** You can configure 4 battery sizes. Use roll to switch between batteries. Use pitch to change battery capacity. Yaw left to go back to the battery menu.
