@@ -7,11 +7,12 @@ ImpulseOSD talks fluently Tramp Telemetry as well as SmartAudio - just like your
 # Auto VTX detection
 
 ImpulseOSD auto-detects which VTX you have connected. It may take up to 40 seconds the first time you connect a VTX for it to detect - after it has been detected once it will find it within a few seconds after your next plugin.
+
 There is no need to configure anything!
 
 **Default channel and band: F8**
 
-**Note: If your KISS FC still has Tramp/SmartAudio/Dummy VTX configured, it will use the channel/ban/power configured in the KISS GUI (ImpulseOSD synchronizes with KISS FC)**
+**Note: If your KISS FC still has Tramp/SmartAudio/Dummy VTX configured, it will use the channel/band/power configured in the KISS GUI (ImpulseOSD synchronizes with KISS FC)**
 
 # Basic VTX settings
 Enter the menu (yaw left while disarmed for more than two seconds) and select **VTX** from the Main Menu.
