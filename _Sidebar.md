@@ -16,6 +16,7 @@ Firmware <br />
 * **[Camera control](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Camera-control)**
 * **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[Advanced display](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced-display)**
+* **[LED strip](https://github.com/ImpulseRC/OSD/wiki/Firmware:-LED-strip)**
 
 Config Tool GUI
 
