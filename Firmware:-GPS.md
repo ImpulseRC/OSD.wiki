@@ -3,7 +3,7 @@ ImpulseOSD supports Ublox M8N based GPS modules. There is no need to configure a
 
 **Magnetometer is completely optional**
 
-It is not necessary to use a magnetometer for the home arrow or compass direction to work. Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
+It is not necessary to use a magnetometer for the home arrow or compass direction to work. Only advantage is that the compass will show the correct value when you are not moving (sitting on the ground or hovering on the same spot). Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
 
 # Mounting your GPS module
 We recommend to mount the GPS on top of your GoPro mount or on top of your GoPro with the cables coming out in the back. You can also mount the module in the back of your back 180 degrees rotated, however that will require a change in the GPS configuration mentioned below.
