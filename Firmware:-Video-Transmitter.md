@@ -12,7 +12,7 @@ There is no need to configure anything!
 
 **Default channel and band: F8**
 
-**Note: If your KISS FC still has Tramp/SmartAudio/Dummy VTX configured, it will use the channel/band/power configured in the KISS GUI (ImpulseOSD synchronizes with KISS FC)**
+**Note: If your KISS FC still has Tramp/SmartAudio/Dummy VTX configured, it will use the channel/band/power configured in the KISS GUI (ImpulseOSD synchronizes with KISS FC). BF users: There is not synchronization at this point.**
 
 # Basic VTX settings
 Enter the menu (yaw left while disarmed for more than two seconds) and select **VTX** from the Main Menu.
