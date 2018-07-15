@@ -19,7 +19,7 @@ Hold yaw left form more than two seconds while disarmed to enter the Main Menu. 
    * **WATTMETER RESET:** If you use the Wattmeter and also the corresponding Icon you can reset the Wattmeter maximum value used for the icon. This is only necessary if you changed from a high consuming power train (motors, props) to a more efficient power train that does not pull as many amps.
    * **CURRENT SENSOR:** We strongly recommend to leave this on **AUTO** unless you know what you are doing. Changing to **SENSOR** will force ImpulseOSD to use the internal current sensor, changing to **ESC** will force ESC telemetry.
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
-   * **BACK:** Go back to Main Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
+   * **BACK:** Go back to the previous menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
 # Battery size quick select
 If you like to fly different sizes batteries on the same quad you don't want to go into the menu every single time to change the battery size: 
