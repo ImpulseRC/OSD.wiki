@@ -34,6 +34,8 @@ The Wolf PDB has a single connector for communication with your flight controlle
 
 The flight controller is automatically detected and configured, no interaction or settings are required to determine the type connected. 
 
+The Wolf PDB is only powered by the Lipo input pads and not via the USB port. To connect via USB and change settings using the desktop Config Tool you must also supply power via the Lipo input pads.
+
 ### KISS Pinout
 ![Wolf PDB KISS Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_KISS_Pinout.jpg)
 
