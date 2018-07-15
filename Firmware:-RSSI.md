@@ -15,7 +15,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **RSSI MAX PPM:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **ANALOG** and the rssi pad on your ImpulseOSD hardware adjust the maximum PPM value.
    * **RSSI WARNING:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **ANALOG** and the rssi pad on your ImpulseOSD hardware adjust the warning percentage.
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
-   * **BACK:** Go back to Main Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
+   * **BACK:** Go back to the previous menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
 # Step 3: Ensure that the RSSI OSD item/label is active
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **BASIC SETUP**. Got to **SET ITEMS** and make sure the **RSSI** item is turned on. You can move it by going back to the **BASIC SETUP MENU** and then select **MOVE ITEMS**. Don't forget to select **SAVE+EXIT** so your settings are not lost when your power cycle!
