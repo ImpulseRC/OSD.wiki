@@ -21,6 +21,10 @@ ImpulseOSD firmware is given a version which consists of two numbers combined wi
 
 *&lt;firmware version&gt;.&lt;settings version&gt;*
 
+You can view the current Config Tool version and the device version in the bottom of the settings panel accessible from the Screen Designer.
+
+![ImpulseOSD Version](https://github.com/ImpulseRC/OSD/blob/master/images/ConfigTool/Version.jpg)
+
 The **firmware version** will increase every time we release a new update. The **settings version** will only increase when we make internal changes to the settings data structure.
 
 The Config Tool is specific to the current **settings version**. It will work with any **firmware version** as long as the **settings version** matches. When we release a firmware update which requires a new **settings version** we will also release a new Config Tool to match. We strongly recommend to keep both the Config Tool and firmware up to date with the latest available.
