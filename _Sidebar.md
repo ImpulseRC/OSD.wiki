@@ -23,3 +23,4 @@ Config Tool GUI
 * **[OSD Settings](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-OSD-Settings)**
 * **[Flashing](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Flashing)**
 * **[Activation](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Activation)**
+<br />
