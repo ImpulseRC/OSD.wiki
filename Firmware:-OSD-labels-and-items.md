@@ -1,1 +1,31 @@
 # General
+   * **CALLSIGN:** You can display your callsign on the OSD.
+   * **TIMER:** A Timer that supports 3 different modes can be displayed on the OSD. It is activated when the quad is armed.
+   * **RSSI:** RSSI of your Radio can be displayed. Please refer to the [RSSI section](https://github.com/ImpulseRC/OSD/wiki/Firmware:-RSSI) how to setup RSSI.
+   * **THROTTLE:** This will display the throttle your radio is currently at from 0% to 100%.
+
+# Power
+   * **VOLTAGE:** The overall voltage of your connected Lipo.
+   * **CELL VOLT.:** ImpulseOSD detects what type of battery has been connected based on the overall voltage and then divides the overall voltage by the type of battery. For e.g. 4S: Cell Voltage = Lipo Voltage / 4. **NOTE:** This does not measure the voltage of each individual cell!!!
+   * **V CAPACITY:** ImpulseOSD tries to measure the remaining capacity based on the voltage of your battery. **NOTE:** This is not as reliable as monitoring mAh and should only be used for low range flights with low amperage draw or as a backup to mAh.
+   * **AMPS:** The current amperage consumed.
+   * **MAH:** The current mAh consumed.
+   * **WATTMETER:** Watts is the true measurement for how much power is being generated. Not amps.
+
+# Video Transmitter
+   * **VTX POWER:** The current power the VTX is set at.
+   * **VTX CHAN.:** The current band/channel the VTX is set at.
+
+# GPS
+   * **ALTITUDE:** Altitude relative to home position (default) or relative to sea level.
+   * **SPEED:** Current speed of your quad.
+   * **EFFICIENCY:** Efficiency is calculated as follows: Speed / Amps = Efficiency. The more speed you have with the least amount of amps the higher your Efficiency will be.
+   * **HOME ARROW:** An arrow pointing to your home (=take off) position along with a distance measurement.
+   * **COMPASS:** A compass showing N, S, E, W etc.
+   * **SATELLITES:** The amount of satellites the GPS is currently communicating with. It should communicate with at least 6 satellites for a good position lock.
+   * **GPS POS.:** Your current GPS coordinates.
+
+# ESC data
+   * **ESC RPM:** The rpm of your motor connected to that particular ESC. Assumes a 14 pole motor (standard in mini quad industry).
+   * **ESC AMPS:** The amps the ESC consumes.
+   * **ESC TEMP:** Current temperature measured by the ESC.
