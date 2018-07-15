@@ -13,3 +13,9 @@ Enter the menu (yaw left while disarmed for more than two seconds) then go to **
    * Yaw right to exit the camera control mode.
 
 **NOTE:** If you accidentally Yaw right while the **internal camera OSD** or **external camera OSD** is still active you will see both ImpulseOSD and the one of the camera OSDs at the same time. No need to panic: Just roll right and you are back in camera control mode. Always exit from the **internal camera OSD** or **external camera OSD** first before moving yaw to the right.
+
+# Troubleshooting
+If you are sure you have connected everything correctly but you cannot enter the **internal camera OSD** or **external camera OSD** by moving Yaw to the left inside the **CAM CONTROL** function you may check here:
+   * **Foxeer PREDATOR:** Some older versions of Foxeer Predator cameras expect different values on their analog input. You can try the **PREDATOR** preset in **SETUP**->**CAMERA CONFIG**->**CAMERA CONTROL:**. **NOTE:** Moving up will not work, but you can around in the camera OSD menu by just going down. Alternative is to use a Runcam camera control board which works with the Foxeer Predator (works with any camera).
+   * **HS1190 based cameras:**  You can try the **HS1190** preset in **SETUP**->**CAMERA CONFIG**->**CAMERA CONTROL**.
+   * **Runcam camera control board or Runcam camera with serial port:** You can force the serial protocol by selecting **SERIAL** in **SETUP**->**CAMERA CONFIG**->**CAMERA CONTROL**.
