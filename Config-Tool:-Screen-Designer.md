@@ -1,7 +1,7 @@
 # Screen Designer
 ImpulseOSD Config Tool has a full graphical screen designer allowing you to configure exactly what you would like your OSD to display, where it should be positioned and how it will look.
 
-All actions you take in the screen designer are immediately reflected on the live video output from the device, including enabling/disabling items, move item locations and changing icon settings. This allows you to get a real preview of your configuration through your goggles as you go. Although changes are displayed immediately, you must press the Save button to make them permanent, otherwise your changes will be lost when you power off the device.
+All actions you take in the screen designer are immediately reflected on the live video output from the device, including enabling/disabling items, moving item locations and changing icon settings. This allows you to get a real preview of your configuration through your goggles as you go. Although changes are displayed immediately, you must press the Save button to make them permanent, otherwise your changes will be lost when you power off the device.
 
 There is both a Light and Dark theme available for the Config Tool which can be selected by clicking the Light/Dark option on the top right in the title bar of the application.
 
