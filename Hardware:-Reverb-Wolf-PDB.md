@@ -14,6 +14,8 @@ The Wolf PDB for the Reverb frame is the first hardware implementation to suppor
 * On-board current sensor
 * 5V camera power
 * 5V or 7.5V VTX power
+* Tramp Telemetry and SmartAudio support
+* Camera control
 * GPS and Mag support
 * LED strip support
 * Microphone with ACG amplifier
