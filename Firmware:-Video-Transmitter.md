@@ -12,6 +12,8 @@ There is no need to configure anything!
 
 **Default channel and band: F8**
 
+**Note: If your KISS FC still has Tramp/SmartAudio configured ImpulseOSD will take the channel settings from the KISS FC. Read about LUA support below for details!
+
 
 # Basic VTX settings
 Enter the menu (yaw left while disarmed for more than two seconds) and select **VTX** from the Main Menu.
