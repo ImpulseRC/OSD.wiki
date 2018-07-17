@@ -14,7 +14,7 @@ Updating takes just a single click and only downloads changed files so it is ver
 
 ### Connection
 
-After checking for and installing any updates the Config Tool will wait for you to connect your ImpulseOSD hardware. Simply connect your USB cable and the device is automatically detected, no COM ports or other configuration is necessary. ImpulseOSD works completely without drivers of any kind, for either changing settings or flashing firmware updates.
+After checking for and installing any updates the Config Tool will wait for you to connect your ImpulseOSD hardware. Simply connect your USB cable and Lipo and the device is automatically detected, no COM ports or other configuration is necessary. ImpulseOSD works completely without drivers of any kind, for either changing settings or flashing firmware updates.
 
 ![ImpulseOSD Config Tool Connection](https://github.com/ImpulseRC/OSD/blob/master/images/ConfigTool/Connection.jpg)
 
