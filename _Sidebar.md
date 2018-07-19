@@ -1,5 +1,6 @@
 **[Home](https://github.com/ImpulseRC/OSD/wiki)** <br />
 **[Getting Started](https://github.com/ImpulseRC/OSD/wiki/Getting-Started)** <br />
+**[Betaflight+WolfPDB: Please read!!!](https://github.com/ImpulseRC/OSD/wiki/Betaflight-WolfPDB:-Please-read!!!)** <br />
 
 Hardware <br />
 
