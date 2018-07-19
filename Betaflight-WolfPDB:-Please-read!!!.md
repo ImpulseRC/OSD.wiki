@@ -1,4 +1,4 @@
-Please follow the following steps so your Wolf PDB will work correctly with your BF FC:
+**Please follow the following steps so your Wolf PDB will work correctly with your BF FC:**
 
 1. ImpulseOSD will communicate with your BF FC via a UART. Choose any free UART on your BF FC and solder RX from the large white plug on the Wolf PDB to TX on the UART of your BF FC - do the same vice versa with TX.
 
