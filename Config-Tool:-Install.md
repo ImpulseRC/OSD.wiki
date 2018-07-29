@@ -19,7 +19,9 @@ After checking for and installing any updates the Config Tool will wait for you 
 ![ImpulseOSD Config Tool Connection](https://github.com/ImpulseRC/OSD/blob/master/images/ConfigTool/Connection.jpg)
 
 ## Mac
-We are currently developing a simple Config Tool for the Mac which will be released soon. At the moment this will only support flashing updated firmware as well as backup and restore of settings. All other features are already configurable via the menus in the OSD.
+To install please download from the App Store: [Download](https://itunes.apple.com/us/app/impulseosd/id1416313087)
+
+At the moment the simple Mac Config Tool will only support flashing updated firmware as well as backup and restore of settings. All other features are already configurable via the menus in the OSD.
 
 ![ImpulseOSD Config Tool Mac Startup](https://github.com/ImpulseRC/OSD/blob/master/images/ConfigTool/MacStartup.jpg)
 
