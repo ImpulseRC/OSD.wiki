@@ -81,3 +81,12 @@ Given that KISS flight controllers have no native GPS support you should connect
 For Betaflight boards you can connect the GPS either directly to the PDB or to your flight controller. The Wolf PDB will intelligently detect your configuration and display GPS data as usual. If you are not using any specific GPS enabled flight modes we strongly recommend that you connect the GPS to your PDB, this will enable the best performance of the OSD features as well as remove any extra processing load from your flight controller.
 
 The Wolf PDB also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working without a Magnetometer connected.
+
+## LEDs (green and red) on WolfPDB
+The WolfPDB has two status LEDs. The green LED is directly connected to the 5V power and should always be lit when a lipo is connected.
+
+The red LED should be flashing in a one second rhythm (we call it the "heartbeat"). That means everything is OK and the OSD loop is running normally.
+
+If it does not flash or is off or on, the OSD loop does not run.
+
+If it flashes in an irregular rhythm it is looking for a flight controller connection or the connection to the flight controller has been interrupted. 
