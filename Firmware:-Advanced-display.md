@@ -21,5 +21,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **CHANGE ORDER:** Change the order of the OSD items/labels. The items/labels will display in the order you set here when you turn your knob.
    * **CENTER OSD:** If your OSD does not appear centered in your goggles, you can fix that here.
    * **CROSSHAIR:** It is **OFF** by default. You can turn it **ON**, then it will show up in the center of your goggles. If you keep rolling right past **ON** the setting will change from -3 to +3: -3 means 3 rows higher than the center, +3 means 3 rows lower than the center. +1 seems to be the overall favorite.
+   * **ANGLE AID:** It is **OFF** by default. Can only be turned **ON** if **CROSSHAIR** is turned **ON**.
    * **TIMER MODE:** Adjust the timer modes as explained above from **RESET, AUTO** and **RACE**. Roll left to go to **RESET** from **AUTO**.
+   * **STAT VOLTAGE:** You can change from **TOTAL** to **CELL** voltage if you prefer to see cell voltage in the statistic screens
 
