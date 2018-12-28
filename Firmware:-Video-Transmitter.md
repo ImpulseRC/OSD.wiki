@@ -42,6 +42,9 @@ ImpulseOSD offers advanced VTX settings to keep your VTX as cool as possible and
 
 **BEACON MODE** is turned off by default.
 
+## VTX power via AUX
+Usually the arm switch is used to switch between low and high power settings of your VTX. If you would like to configure the power used via a separate switch (AUX channel) from your radio. The low and high power setting will then only be set via the switch position and ignore arming and disarming.
+
 ## Adjusting Advanced VTX settings
 Select **ADVANCED** while inside the VTX menu
   * **PIT BOOT CHAN** Select the AUX channel you wish to use for **PIT BOOT**. Please make sure you have that configured on your radio first!
