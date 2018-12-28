@@ -6,7 +6,7 @@ Inherited from Alex Wolf's KISS OSD FW, it is possible to configure a knob on yo
 
 # Crosshair
 You can activate a crosshair in the center of your screen which can be helpful when you try to aim at gates or gaps.There is also an adjustment to move the crosshair a bit higher and lower from its center position.
-## Angle aid
+# Angle aid
 When flying at extreme angles between 60 and 90 degrees you can activate the angle aid feature which shows a thin line to the left of your crosshair once the angle exceeds 64 degrees. Once the thin line lines up with the vertical line of the crosshair you are close to 90 degrees - pushing it further could cause your copter to run into the ground. **NOTE:** The crosshair must be active to use the Angle aid feature. If you use a BF FC make sure the accelerometer is active.
 
 # Timer modes
