@@ -58,5 +58,6 @@ Select **ADVANCED** while inside the VTX menu
 
 ## LUA support
 If your KISS FC still has Tramp/SmartAudio/Dummy VTX configured, it will use the channel/band/power configured in the KISS GUI. ImpulseOSD synchronizes with KISS FC: Any channel/band/power change made in ImpulseOSD will be saved on the KISS FC as well - and vice versa. This enables you to change VTX settings via LUA or KISS GUI.
+Our recommendation is to use Dummy VTX if you wish to have LUA support. Do not leave it on SmartAudio, that can cause delays with the ESC telemetry.
 
 **BF users: There is not synchronization at this point (which does not mean it won't be there in the future ;)**
