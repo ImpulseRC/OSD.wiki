@@ -44,6 +44,9 @@ The Wolf PDB is only powered by the Lipo input pads and not via the USB port. To
 ### Betaflight Pinout
 ![Wolf PDB Betaflight Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_BF_Pinout.jpg)
 
+### Rev2 changes
+![Wolf PDB Rev2 changes](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf Rev2.png)
+
 ## Power
 
 The Wolf PDB has dual cascading switching and linear regulators to clean up the noisy power coming from the input so that you get the very best performance from your camera and video transmitter.
