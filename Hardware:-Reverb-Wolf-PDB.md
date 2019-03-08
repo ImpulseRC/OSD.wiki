@@ -45,7 +45,7 @@ The Wolf PDB is only powered by the Lipo input pads and not via the USB port. To
 ![Wolf PDB Betaflight Pinout](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_BF_Pinout.jpg)
 
 ### Rev2 changes
-![Wolf PDB Rev2 changes](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf Rev2.png)
+![Wolf PDB Rev2 changes](https://github.com/ImpulseRC/OSD/blob/master/images/Wolf/Wolf_Rev2.png)
 
 ## Power
 
