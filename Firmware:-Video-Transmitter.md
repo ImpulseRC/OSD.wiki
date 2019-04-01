@@ -50,7 +50,7 @@ Select **ADVANCED** while inside the VTX menu
   * **PIT BOOT CHAN** Select the AUX channel you wish to use for **PIT BOOT**. Please make sure you have that configured on your radio first!
   * **PIT BOOT RANGE** Select the range where the VTX should wake up from pit mode. Please make sure you have that configured on your radio first!
   * **GPS HOME BOOT** If you have a GPS connected and **PIT BOOT** configured it will wake up your VTX after the home position has been initialized by ImpulseOSD.
-  * **VTX MAX POWER** If you leave this as 0mW ImpulseOSD will assume 600mW for Tramp Telemetry and 800mW for SmartAudio. Some VTX using Tramp Telemetry or SmartAudio use different maximum power levels, so you can set them here.
+  * **VTX MAX POWER** If you leave this as 0mW ImpulseOSD will assume 600mW for Tramp Telemetry and 800mW for SmartAudio. Some VTX using Tramp Telemetry or SmartAudio use different maximum power levels, so you can set them here. Example: Unify Pro HV SE: set to 1000mW. Unify Nano (not the Pro32!): 50mW. Don't forget to double check your power settings after you changed the VTX max power!
   * **CHAN. OVERRIDE** This is ON by default and should only be turned off if you prefer to use a Wand for your Tramp. Turning this off will prevent ImpulseOSD to override the channel set by the Wand prior.
   * **POWER OVERRIDE** ON by default, this setting is similar to CHAN. OVERRIDE and is specific to Wand users that do not want ImpulseOSD to change the power levels selected by the Wand by arming or disarming the quad.
   * **BEACON MODE** OFF by default, turn it on to turn your quad into a shiny beacon!
