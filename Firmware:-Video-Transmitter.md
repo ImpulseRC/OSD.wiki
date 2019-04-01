@@ -35,6 +35,12 @@ ImpulseOSD offers advanced VTX settings to keep your VTX as cool as possible and
 
 **ATTENTION:** Arming your quad will always disable pit mode - so if you have selected the wrong AUX channel by accident just arm your quad and disarm. DO NOT DO THIS ON YOUR DESK UNLESS YOU HAVE YOUR PROPS REMOVED. You have been warned.
 
+## PIT MODE ON A SWITCH
+**Note: This only works for Tramp and SmartAudio 2.1 devices**
+
+Simply set 0mW for the low power setting and assign a switch to the VTX power setting (see VTX power via AUX below).
+
+
 ## BEACON MODE
 **BEACON MODE** is trying to save your VTX and your battery from draining while you are in a dire situation: for whatever reason you have crashed your quad in a spot which will take you some time to get to. **BEACON MODE** will activate 60 seconds after a failsafe has been detected - and either turn your quad into pit mode (Tramp) or lowest power level (SmartAudio) for 60 seconds. Then it will turn the power up to the maximum level you have configured for 15 seconds - acting like a beacon - and then start the cycle all over again.
 
