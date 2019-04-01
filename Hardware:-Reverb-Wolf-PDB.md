@@ -36,7 +36,7 @@ The Wolf PDB has a single connector for communication with your flight controlle
 
 **NEW (V39.12 and higher):** Direct CRSF and SBUS support. Remove the connectors from the pigtail and solder PDB RX to CRSF TX or SBUS. CRSF users can optionally solder PDB TX to CRSF RX if you wish to receive battery and GPS telemetry on your radio.
 
-The flight controller is automatically detected and configured, no interaction or settings are required to determine the type connected. 
+The flight controller/receiver is automatically detected and configured, no interaction or settings are required to determine the type connected. 
 
 The Wolf PDB is only powered by the Lipo input pads and not via the USB port. To connect via USB and change settings using the desktop Config Tool you must also supply power via the Lipo input pads.
 
