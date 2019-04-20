@@ -1,6 +1,8 @@
 # Introduction
 ImpulseOSD supports Ublox M8N based GPS modules. There is no need to configure anything in the GPS since it is auto configured by ImpulseOSD during plug-in.
 
+Betaflight users please make sure you read the GPS section [here](https://github.com/ImpulseRC/OSD/wiki/Betaflight-WolfPDB:-Please-read!!!)
+
 **Magnetometer is completely optional**
 
 It is not necessary to use a magnetometer for the home arrow or compass direction to work. The only advantage of the magnetometer: The compass will show the correct value when you are not moving (sitting on the ground or hovering on the same spot). Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
