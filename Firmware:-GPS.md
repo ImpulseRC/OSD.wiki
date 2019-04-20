@@ -5,7 +5,7 @@ Betaflight users please make sure you read the GPS section [here](https://github
 
 **Magnetometer is completely optional**
 
-It is not necessary to use a magnetometer for the home arrow or compass direction to work. The only advantage of the magnetometer: The compass will show the correct value when you are not moving (sitting on the ground or hovering on the same spot). Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
+It is not necessary to use a magnetometer for the home arrow or compass direction to work. With ImpulseOSD V39.12 or higher you have the option to "Trust" your magnetometer - in that case it will always use the mag data which results in a much faster home arrow! Only activate the "Trust" option if you are 100% sure your magnetometer works correctly! Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
 
 # Mounting your GPS module
 We recommend to mount the GPS on top of your GoPro mount or on top of your GoPro with the cables coming out in the back. You can also mount the module in the back of your back 180 degrees rotated, however that will require a change in the GPS configuration mentioned below.
@@ -45,4 +45,4 @@ On the bottom of the screen it will show the current heading under **COMPASS RAW
 
 Once you have aligned the magnetometer, turn your quad to a different heading and double check again with your reference compass.
 
-Your first flight should not be very far unless you are sure the arrow always points toward your takeoff spot (fly around the spot in a larger circle).
+If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.**
