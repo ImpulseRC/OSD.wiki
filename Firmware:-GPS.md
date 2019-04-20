@@ -1,7 +1,7 @@
 # Introduction
 ImpulseOSD supports Ublox M8N based GPS modules. There is no need to configure anything in the GPS since it is auto configured by ImpulseOSD during plug-in.
 
-Betaflight users please make sure you read the GPS section [here](https://github.com/ImpulseRC/OSD/wiki/Betaflight-WolfPDB:-Please-read!!!)
+Betaflight users please make sure you read the GPS section [here](https://github.com/ImpulseRC/OSD/wiki/Betaflight-WolfPDB:-Please-read!!!).
 
 **Magnetometer is completely optional**
 
