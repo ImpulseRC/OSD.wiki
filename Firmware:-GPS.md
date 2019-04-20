@@ -24,6 +24,11 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
 # Magnetometer support
 Setting up the magnetometer requires a calibration, and a manual correction using the magnetic declination parameters. If you choose to connect your magnetometer we strongly recommend that you double check it is pointing the right way no matter how you turn your quad.
 
+Hardware support:
+* HMC5883L
+* QMC5883L
+* LIS3MDL (implemented, but not tested)
+
 # Magnetometer Step 1: Configure tilt correction
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **GPS** and finally **MAGNETOMETER**.
 
