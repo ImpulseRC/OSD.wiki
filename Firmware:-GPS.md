@@ -7,7 +7,7 @@ Betaflight users please make sure you read the GPS section [here](https://github
 
 It is not necessary to use a magnetometer for the home arrow or compass direction to work. With ImpulseOSD V39.12 or higher you have the option to "Trust" your magnetometer - in that case it will always use the mag data which results in a much faster home arrow! Only activate the "Trust" option if you are 100% sure your magnetometer works correctly! Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
 
-Attention CRSF/SBUS users: If you are not using a KISS or BF FC it is not recommended to use a Magnetometer. The tilt correction won't work (since we cannot get the accelerometer data from the FC) so the mag will only display the correct heading if it is level to the ground. 
+**Attention CRSF/SBUS users:** If you are not using a KISS or BF FC it is not recommended to use a Magnetometer. The tilt correction won't work (since we cannot get the accelerometer data from the FC) so the mag will only display the correct heading if it is level to the ground. 
 
 # Mounting your GPS module
 We recommend to mount the GPS on top of your GoPro mount or on top of your GoPro with the cables coming out in the back. You can also mount the module in the back of your back 180 degrees rotated, however that will require a change in the GPS configuration mentioned below.
