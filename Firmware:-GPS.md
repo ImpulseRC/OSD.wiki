@@ -45,4 +45,4 @@ On the bottom of the screen it will show the current heading under **COMPASS RAW
 
 Once you have aligned the magnetometer, turn your quad to a different heading and double check again with your reference compass.
 
-If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.**
+If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.** That will drastically speed up your home arrow.
