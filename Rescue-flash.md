@@ -9,4 +9,4 @@ If you have no OSD or the red LED does not flash or just stays on you can try th
 5. Start GUI and select "Full chip erase"
 6. Flash FW
 
-In most cases this will bring everything back to its original state.
+In most cases this will bring everything back to its original state. You will have to setup your OSD again though, all settings have been reset to defaults.
