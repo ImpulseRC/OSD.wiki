@@ -11,9 +11,9 @@ Besides configuration on ImpulseOSD, you must configure your Radio or Receiver t
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **RSSI**
    * **RSSI PRESET:** Select **FRSKY** or **CRSF=LQ** if you are using either. Otherwise select **CUSTOM**.
    * **RSSI CHANNEL:** Select the AUX channel that you previously configured in Step 1. You can double check if you selected the correct channel by watching **RSSI RAW** on the bottom of the screen. BF users who have setup RSSI in their BF Configurator can also select **TELEMETRY**. If you have analog RSSI connected, select **RSSI PAD**.
-   * **RSSI MIN PPM:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **ANALOG** and the rssi pad on your ImpulseOSD hardware adjust the minimum PPM value.
-   * **RSSI MAX PPM:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **ANALOG** and the rssi pad on your ImpulseOSD hardware adjust the maximum PPM value.
-   * **RSSI WARNING:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **ANALOG** and the rssi pad on your ImpulseOSD hardware adjust the warning percentage.
+   * **RSSI MIN PPM:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **RSSI PAD** and the rssi pad on your ImpulseOSD hardware adjust the minimum PPM value.
+   * **RSSI MAX PPM:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **RSSI PAD** and the rssi pad on your ImpulseOSD hardware adjust the maximum PPM value.
+   * **RSSI WARNING:** Do not change this value if you are using either **FRSKY** or **CRSF=LQ** presets or you know what you are doing! If you are using **RSSI PAD** and the rssi pad on your ImpulseOSD hardware adjust the warning percentage.
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
    * **BACK:** Go back to the previous menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
