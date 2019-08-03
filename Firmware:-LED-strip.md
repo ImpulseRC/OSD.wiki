@@ -8,7 +8,8 @@ ImpulseOSD supports up to 64 LEDs using the common WS2812 protocol. We could dri
    * **ON:** LED is on and will display the color configured under Color2.
    * **ARMED:** When disarmed, the LED uses the color configured under Color1. When armed, the LED uses the color configured under Color2.
    * **THROTTLE:** Depending on the throttle position, the LEDs will display a color which is interpolated between Color1 and Color2
-   * **KNIGHT:** Anyone that remembers the car K.I.T.T. from the 80s series Knight Rider will know what this is - the rest can just quickly look it up on youtube ;) We recommend configuring at least 4 consecutive LEDs with **KNIGHT** mode (the original had 8 "LEDs")
+   * **KNIGHT:** Anyone that remembers the car K.I.T.T. from the 80s series Knight Rider will know what this is - the rest can just quickly look it up on youtube ;) We recommend configuring at least 4 consecutive LEDs with **KNIGHT** mode (the original had 8 "LEDs"). Tip: Set Red for Color2 to 255. Other colors work of course too, but that will give you the original effect.
+   * **SPARKLE:** Select a color with Color2 and set SPARKLE mode for at least 2 LEDs (we recommend 4 or more). The LEDs will show with the color you selected and they will "sparkle" in white randomly.
 
 # LED strip menu
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **LED STRIP**.
