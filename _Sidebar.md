@@ -16,7 +16,7 @@ Firmware <br />
 * **[Battery](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Battery)**
 * **[RSSI](https://github.com/ImpulseRC/OSD/wiki/Firmware:-RSSI)**
 * **[Camera control](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Camera-control)**
-* **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
+* **[GPS/Magnetometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[LED strip](https://github.com/ImpulseRC/OSD/wiki/Firmware:-LED-strip)**
 * **[Advanced display](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced-display)**
 
