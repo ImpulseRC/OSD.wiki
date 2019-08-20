@@ -37,7 +37,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
 If you have followed our suggestion to mount the GPS (including the magnetometer) on to of you GoPro camera mount, it is probably tilted by 30 or 40 degrees depending on what camera mount you are using. Magnetometers are sensitive against tilt and need to be corrected for that. ImpulseOSD needs to know at what angle you have your magnetometer tilted, so please enter the value under **TILT CORRECTION**. Default is 30 degrees. If you mounted it parallel to your FC, enter 0 degrees.
 
 # Magnetometer Step 2: Calibration
-For the calibration to work, you must activate the Accelerometer on your KISS/BF FC. For KISS simply put Level mode on an AUX channel (even if your radio does not use the AUX channel or you never plan to use it). For BF activate the Accelerometer in the configurator.
+For the calibration to work, you must activate the Accelerometer on your KISS/BF FC. For KISS simply put Level mode on an AUX channel (even if your radio does not use the AUX channel or you never plan to use it). For BF activate the Accelerometer in the configurator. In any case you must calibrate your Accelerometer first using the KISS/BF configuration GUIs!
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **GPS** and finally **MAGNETOMETER**.
 
