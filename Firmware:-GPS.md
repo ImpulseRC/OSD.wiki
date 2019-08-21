@@ -41,7 +41,7 @@ For the calibration to work, you must activate the Accelerometer on your KISS/BF
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **GPS** and finally **MAGNETOMETER**.
 
-Roll right on **MAGNETOMETER CALIBRATION** and turn your quad slowly multiple times around all 3 axes: Roll, Pitch and Yaw. You have 30 seconds to complete the calibration.
+Roll right on **MAGNETOMETER CALIBRATION** and turn your quad slowly multiple times around all 3 axes: Roll, Pitch and Yaw. You have 60 seconds to complete the calibration.
 
 # Magnetometer Step 3: Magnetic declination and offset correction
 Now that the tilt correction and calibration is set properly, we need to double check if the magnetometer displays the correct heading. Move your quad to an area with little magnetic distortions (go out in a field) and align it on the ground to a certain heading (e.g. 0 degrees or 180 degrees) using the compass app on your phone or any other compass you trust.
