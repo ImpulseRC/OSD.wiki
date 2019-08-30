@@ -1,7 +1,7 @@
 # Introduction
 ImpulseOSD supports various RSSI sources including FrSky, CRSF and analog RSSI. RSSI values can be displayed as a bar icon, percentage (CRSF) or in dB (FrSky). Some configuration is necessary to get RSSI into ImpulseOSD which is explained in three steps below.
 
-**NEW**: Starting with KISS FC version 1.3RC39b you now longer have to configure anything - RSSI will be pulled automatically through the KISS FC!!!
+**NEW**: Starting with KISS FC version 1.3RC39b and ImpulseOSD V50.14 you now longer have to configure anything - RSSI will be pulled automatically through the KISS FC!!!
 
 # Step 1: Configuring your Radio, Receiver or Analog input
 Besides configuration on ImpulseOSD, you must configure your Radio or Receiver to transmit RSSI values on a free AUX channel. There are several manuals written by 3rd parties how to do this:
