@@ -34,7 +34,7 @@ Although it is something we haven't directly tried, it should be possible to ada
 
 The Wolf PDB has a single connector for communication with your flight controller and ships with a pigtail which allows plug and play operation with KISS V1 and V2 flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
 
-**NEW (V39.12 and higher):** Direct CRSF and SBUS support. Remove the connectors from the pigtail and solder PDB RX to CRSF TX or SBUS (see Betaflight schematic below "To Betaflight FC"). CRSF users can optionally solder PDB TX to CRSF RX if you wish to receive battery and GPS telemetry on your radio.
+**NEW (V39.12 and higher):** Direct CRSF and SBUS support. Remove the connectors from the pigtail and solder PDB RX to CRSF TX or SBUS (see Betaflight schematic below "To Betaflight FC"). CRSF users can optionally solder PDB TX to CRSF RX if you wish to receive battery and GPS telemetry on your radio. NOTE: This is intended for users that wish to use ImpulseOSD products on a wing or different FC (e.g. FlightOne, FalcoX etc.) that is not directly supported. If you use KISS or BF please connect the FC instead. GPS info will be forwarded to your radio telemetry automatically in that case.
 
 The flight controller/receiver is automatically detected and configured, no interaction or settings are required to determine the type connected. 
 
