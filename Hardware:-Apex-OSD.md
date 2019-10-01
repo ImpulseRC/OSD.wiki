@@ -27,7 +27,7 @@ The Apex OSD is designed for the Apex frame and mounts right behind the camera i
 
 Although it is something we haven't directly tried, it should be possible to fit the Apex OSD in many other frames. To help you in making a decision as to whether this might work for you we have provided the physical outline of the board in DXF format. You should be able to print this out and test the fit.
 
-[Wolf DXF Outline](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/Wolf_Outline.zip)
+[Apex DXF Outline](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/Wolf_Outline.zip)
 
 **Warning**: The Apex OSD requires clean 7.5V or 5V power to operate. If you cannot fit the Apex regulator board in your build please make sure to supply it with a clean 7.5V or 5V regulator.
 
