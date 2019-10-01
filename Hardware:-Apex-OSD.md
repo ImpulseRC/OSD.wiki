@@ -6,7 +6,7 @@
 
 ## Overview
 
-The Apex OSD for the Apex frame is based on ImpulseOSD introduced with the Wolf PDB. Pilots which are familiar with the Wolf PDB will feel immediately at home using the Apex OSD.
+The Apex OSD for the Apex frame runs ImpulseOSD firmware introduced with the Wolf PDB. Pilots which are familiar with the Wolf PDB will feel immediately at home using the Apex OSD.
 
 ## Specifications
 
