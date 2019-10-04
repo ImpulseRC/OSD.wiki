@@ -68,9 +68,11 @@ For classic camera control the Apex OSD has a dedicated true analog output. This
 Via the same camera control pad the Apex OSD also features a serial port specifically for the newer generation of camera with digital control. This includes controlling recording of the Runcam Split as well as many other camera via the Runcam control adapter.
 
 ## Video Transmitter Control
-To get the full video transmitter control features of ImpulseOSD it's important to connect your Unify SmartAudio or Tramp Telemetry wire directly to the PDB and not to your flight controller!
+To get the full video transmitter control features of ImpulseOSD it's important to connect your Unify SmartAudio or Tramp Telemetry wire directly to the Apex OSD and not to your flight controller!
 
-Please connect your video transmitter control wire to the TX pad of the dedicated VTX serial port on the PDB. The video transmitter is automatically detected and configured, no interaction or settings are required to determine the type connected.
+Please connect your video transmitter control wire to the TX pad of the dedicated VTX serial port on the Apex OSD. The video transmitter is automatically detected and configured, no interaction or settings are required to determine the type connected.
+
+***SmartAudio and Audio:*** Most SmartAudio VTX devices only have one cable for SmartAudio and Audio. In that case simple strip off the SmartAudio cable a bit longer and solder it across both the VTX and Audio pad on the Apex OSD. 
 
 ## GPS Connection
 The Apex OSD has a comprehensive set of GPS enabled features that work across both KISS and Betaflight.
