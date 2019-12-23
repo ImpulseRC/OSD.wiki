@@ -24,5 +24,5 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **ANGLE AID:** It is **OFF** by default. Can only be turned **ON** if **CROSSHAIR** is turned **ON**.
    * **TIMER MODE:** Adjust the timer modes as explained above from **RESET, AUTO** and **RACE**. Roll left to go to **RESET** from **AUTO**.
    * **STAT VOLTAGE:** You can change from **TOTAL** to **CELL** voltage if you prefer to see cell voltage in the statistic screens
-   * **GRAPHICAL OSD** Opens the [Graphical OSD](http://osd-storage.impulserc.com/deploy/setup.exe) options page. Please note that older Wolf V1/V2 hardware using character based OSD chips do not support these Graphical OSD features.
+   * **GRAPHICAL OSD** Opens the [Graphical OSD](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Graphical-OSD-options) options page. Please note that older Wolf V1/V2 hardware using character based OSD chips do not support these Graphical OSD features.
 
