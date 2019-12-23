@@ -20,6 +20,7 @@ Firmware <br />
 * **[GPS + Magnetometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[LED strip](https://github.com/ImpulseRC/OSD/wiki/Firmware:-LED-strip)**
 * **[Advanced display](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced-display)**
+* **[Graphical OSD](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Graphical-OSD-options)**
 
 Config Tool GUI
 
