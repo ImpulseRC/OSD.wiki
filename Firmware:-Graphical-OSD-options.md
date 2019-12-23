@@ -1,27 +1,28 @@
-# Advanced display options
-It is not necessary to change or set these options for a great ImpulseOSD experience. However, if you think you are missing some features or are simply curious what else can be tweaked in the OSD: please continue reading.
+# Graphical OSD options
+Please note that these options are only available on newer ImpulseOSD hardware such as the Apex OSD and Wolf V3. Wolf V1/V2 do not have these features since the OSD chip used on these boards is not graphical, but character based.
 
-# Reduce items/labels concept
-Inherited from Alex Wolf's KISS OSD FW, it is possible to configure a knob on your radio which allows you to dynamically reduce/increase the OSD items/labels on your screen. You can configure the order in which they will be displayed: turning your knob all the way to the left will turn all OSD items/labels off - turning the knob to the right will turn them on one by one in the order you have them configured.
+# Stick overlay
+Purpose of the stick overlay is simple replacement for a stick cam. You match the DVR of your flight with your HD footage and crop the stick overlay into your final HD footage. No need for a separate camera pointing towards your sticks.
 
-# Crosshair
-You can activate a crosshair in the center of your screen which can be helpful when you try to aim at gates or gaps.There is also an adjustment to move the crosshair a bit higher and lower from its center position.
-# Angle aid
-When flying at extreme angles between 60 and 90 degrees you can activate the angle aid feature which shows a thin line to the left of your crosshair once the angle exceeds 64 degrees. Once the thin line lines up with the vertical line of the crosshair you are close to 90 degrees - pushing it further could cause your copter to run into the ground. **NOTE:** The crosshair must be active to use the Angle aid feature. If you use a BF FC make sure the accelerometer is active.
+To activate the stick overlay, either use the GUI and turn the "Sticks" on under "General" or go to **SETUP**, then **BASIC SETUP**, then **SET ITEMS** to activate the Sticks (just like the other OSD labels).
 
-# Timer modes
-ImpulseOSD supports 3 timer modes: **RESET, AUTO** and **RACE**. In any of the timer modes the timer is started by arming the quad and applying at least 5% throttle. 
-   * **RESET:** The timer resets every single time you disarm your quad.
-   * **AUTO** is default: The timer stops when you disarm, and continues when you arm and apply at least 5% throttle.
-   * **RACE:** The race timer does not stop once activated and starts blinking at 1:50 to indicate that the race is almost over.
+# Frame
+The HD cams our quads carry often have a different FOV than the FPV cams we use (typically smaller). The frame is an aid you can display that captures the area your HD cam would see so you are focusing on the right area during your flight. Please note that there will not be any GUI support for the Frame - that does not make much sense since this depends on the lens you use and you have to double check that with your goggles anyhow.
 
-# Advanced display menu
-Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **ADVANCED DISPLAY**.
-   * **REDUCE ITEMS:** Set the AUX channel you have configured (preferably a knob) on your radio to reduce items/labels.
-   * **CHANGE ORDER:** Change the order of the OSD items/labels. The items/labels will display in the order you set here when you turn your knob.
-   * **CENTER OSD:** If your OSD does not appear centered in your goggles, you can fix that here.
-   * **CROSSHAIR:** It is **OFF** by default. You can turn it **ON**, then it will show up in the center of your goggles. If you keep rolling right past **ON** the setting will change from -3 to +3: -3 means 3 rows higher than the center, +3 means 3 rows lower than the center. +1 seems to be the overall favorite.
-   * **ANGLE AID:** It is **OFF** by default. Can only be turned **ON** if **CROSSHAIR** is turned **ON**.
-   * **TIMER MODE:** Adjust the timer modes as explained above from **RESET, AUTO** and **RACE**. Roll left to go to **RESET** from **AUTO**.
-   * **STAT VOLTAGE:** You can change from **TOTAL** to **CELL** voltage if you prefer to see cell voltage in the statistic screens
+# Invert OSD
+This is very simple: Every pixel that is white will turn black - and vice versa. This may come in handy when you are flying in areas with white background, e.g. ice and snow.
+
+# White/Black level
+This will manipulate the intensity of the black and white pixels, making them less intense (lower value) or more intense (higher value).
+
+# Graphical OSD menu
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **ADVANCED DISPLAY** and then **GRAPHICAL OSD**.
+   * **WHITE LEVEL:** Increase/decrease the intensity of the white pixels in your OSD.
+   * **BLACK LEVEL:** Increase/decrease the intensity of the black pixels in your OSD.
+   * **FRAME:** It is **OFF** by default. You can turn it on by choosing **THIN** or **THICK** which will display a frame thin or thick correspondingly. You can review and resize the frame under **FRAME SETUP** further below
+   * **FRAME AUX:** It is **OFF** by default - if you chose to turn the frame on in thin or thick mode it would stay permanently on. If you choose to select an AUX channel it will only be displayed if the AUX channel is set to the range configured in **FRAME RANGE:**
+   * **FRAME RANGE:** It is **OFF** by default. Select a range for your AUX channel so the frame is shown.
+   * **FRAME SETUP:** This will show the frame and the OSD labels you have chosen and allow you to move and resize the frame. Yaw right to change from move to resize and vice versa. Use roll/pitch to move resize. Yaw left to exit the setup.
+   * **STICK MODE:** If you use the stick overlay, you can define the radio mode you use here. Default is **MODE 2**.
+   * **INVERT OSD:** It is **OFF** by default, turn **ON** to invert black/white.
 
