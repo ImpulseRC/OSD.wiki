@@ -5,7 +5,7 @@
 
 Hardware <br />
 
-* **[Reverb Wolf PDB](https://github.com/ImpulseRC/OSD/wiki/Hardware:-Reverb-Wolf-PDB)** <br />
+* **[Wolf PDB V1 + V2](https://github.com/ImpulseRC/OSD/wiki/Hardware:-Reverb-Wolf-PDB)** <br />
 * **[Apex OSD](https://github.com/ImpulseRC/OSD/wiki/Hardware:-Apex-OSD)** <br />
 
 Firmware <br />
