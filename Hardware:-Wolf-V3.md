@@ -5,7 +5,7 @@
 
 ## Overview
 
-The Wolf V3 for the Apex frame runs ImpulseOSD firmware introduced with the Wolf V3 V1.
+The Wolf V3 runs ImpulseOSD firmware introduced with the Wolf V3 V1.
 
 ## Specifications
 
