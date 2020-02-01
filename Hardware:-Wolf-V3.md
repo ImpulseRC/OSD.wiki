@@ -1,6 +1,6 @@
 <h1 align="center">Wolf V3</h1>
 <p align="center">
-<img src="https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/WolfV3.jpg">
+<img src="https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/WolfV3.png>
 </p>
 
 ## Overview
