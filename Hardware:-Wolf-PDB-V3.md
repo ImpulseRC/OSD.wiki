@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Wolf V3 runs ImpulseOSD firmware introduced with the Wolf V3 V1.
+The Wolf PDB V3 runs ImpulseOSD firmware introduced with the Wolf PDB V1.
 
 ## Specifications
 
