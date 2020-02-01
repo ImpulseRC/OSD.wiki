@@ -3,7 +3,7 @@ Instead of the default ImpulseRC Logo and ImpulseOSD Text you can upload your ow
 
 ![ImpulseOSD Logo button](https://github.com/ImpulseRC/OSD/blob/master/images/ConfigTool/CustomLogo1.jpg)
 
-Every time you open Custom Logo the Config Tool will read the Logo and Text from the device. This ensures that you will see exactly what is stored on the device - since it can be reset to the default font if you e.g. flash with a full chip erase.
+Once you click the Logo button the Config Tool will read the Logo and Text from the device. This ensures that you will see exactly what is stored on the device - since it can be reset to the default font if you e.g. flash with a full chip erase.
 
 ![ImpulseOSD Receive Logo](https://github.com/ImpulseRC/OSD/blob/master/images/ConfigTool/CustomLogo2.jpg)
 
