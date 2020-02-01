@@ -27,7 +27,7 @@ The Wolf V3 fits directly in the Apex+Reverb frame and mounts to the upper main 
 
 Although it is something we haven't directly tried, it should be possible to adapt the Wolf V3 to mount in many other frames. To help you in making a decision as to whether this might work for you we have provided the physical outline of the board in DXF format. You should be able to print this out and test the fit.
 
-[Wolf V3 DXF Outline](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/WolfV3_Outline.zip)
+[Wolf V3 DXF Outline](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/Wolf_Outline.zip)
 
 **Warning**: Because the PDB sits flush with the carbon plate on a Apex/Reverb the USB port is located close to the frame. We have found that in some rare cases certain USB cables have too much plastic around their connector to be inserted cleanly in to the Wolf PDB when it is mounted. Please take care and don't force anything! If you are in doubt, please try to find a USB cable which has less plastic around the connector.
 
