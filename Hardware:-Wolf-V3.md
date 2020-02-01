@@ -48,7 +48,7 @@ The Wolf V3 is only powered by the Lipo input pads and not via the USB port. To 
 
 ## Power
 
-TThe Wolf V3 has dual cascading switching and linear regulators to clean up the noisy power coming from the input so that you get the very best performance from your camera and video transmitter.
+The Wolf V3 has dual cascading switching and linear regulators to clean up the noisy power coming from the input so that you get the very best performance from your camera and video transmitter.
 
 The 3S to 6S Lipo input feeds a 7.5V regulator with a 2.5A capacity. This in turn feeds a 5V regulator with a 1.5A capacity. In out testing this is more than enough to power any standard FPV camera and video transmitter, as well as a GPS. We do not recommend powering extra devices from the PDB as you are at risk of overloading the regulators, this includes cameras such as the Runcam Split series which have high current requirements.
 
