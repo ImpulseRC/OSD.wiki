@@ -41,8 +41,10 @@ The flight controller/receiver is automatically detected and configured, no inte
 
 The Wolf V3 is only powered by the Lipo input pads and not via the USB port. To connect via USB and change settings using the desktop Config Tool you must also supply power via the Lipo input pads.
 
+### KISS Pinout
 ![KISS Pinout](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/WolfV3_KISS_Pinout.jpg)
 
+### Betaflight Pinout
 ![Betaflight Pinout](https://raw.githubusercontent.com/ImpulseRC/OSD/master/images/Wolf/WolfV3_BF_Pinout.jpg)
 
 ## Power
