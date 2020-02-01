@@ -28,6 +28,7 @@ Config Tool GUI
 * **[Install](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Install)**
 * **[Screen Designer](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Screen-Designer)**
 * **[Fonts](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Fonts)**
+* **[Custom Logo](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Custom-Logo)**
 * **[OSD Settings](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-OSD-Settings)**
 * **[Flashing](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Flashing)**
 * **[Activation](https://github.com/ImpulseRC/OSD/wiki/Config-Tool:-Activation)**
