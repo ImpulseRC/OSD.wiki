@@ -33,7 +33,7 @@ Although it is something we haven't directly tried, it should be possible to fit
 
 ## Wiring and Connections
 
-The Apex OSD in combination with the Apex regulator board have a single connector for communication with your flight controller and ships with a pigtail which allows plug and play operation with KISS V1+V2 and FETtec flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
+The Apex OSD in combination with the Apex regulator board have a single connector for communication with your flight controller and ships with a pigtail which allows plug and play operation with KISS V1+V2 and FETtec flight controllers. For Betaflight FCs you can remove the connectors from the pigtail and direct solder the serial port to your Betaflight FC.
 
 **Tip**: Route the wires between the regulator and OSD away from the 4in1 ESC. Routing the wires close to the ESC can cause connection issues between OSD and FC.
 
