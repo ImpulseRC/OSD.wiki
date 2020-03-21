@@ -35,6 +35,8 @@ Although it is something we haven't directly tried, it should be possible to fit
 
 The Apex OSD in combination with the Apex regulator board have a single connector for communication with your flight controller and ships with a pigtail which allows plug and play operation with KISS V1+V2 and FETtec flight controllers. For Betaflight you can remove the connectors from the pigtail and direct solder the power, motor signals, serial port and optionally ESC telemetry wire.
 
+**Tip**: Route the wires between the regulator and OSD away from the 4in1 ESC. Routing the wires close to the ESC can cause connection issues between OSD and FC.
+
 Although Impulse OSD supports direct CRSF and SBUS connections for use with other FCs than KISS and Betaflight, we need to point out that the Apex OSD does not have any internal voltage or amperage sensors so you won't have any voltage or amperage information in your OSD. We did implement voltage and amperage support via CRSF but it depends on the FC you are using if it actually sends this information at an acceptable frequency.
 
 The flight controller/receiver is automatically detected and configured, no interaction or settings are required to determine the type connected. 
