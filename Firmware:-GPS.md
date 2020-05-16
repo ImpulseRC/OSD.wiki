@@ -77,4 +77,4 @@ On the bottom of the screen it will show the current heading under **COMPASS RAW
 
 Once you have aligned the magnetometer, turn your quad to a different heading and double check again with your reference compass.
 
-If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.** That will drastically speed up your home arrow. Fly around yourself in close range and double check if your home arrow points towards home.
+If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.** That will drastically speed up your home arrow. Fly around yourself in close range and double check if your home arrow points towards home. If your home arrow points correctly home in all situations then you can activate the **TRUST MAG RTH** setting - then KISS/BF can take advantage of the mag data as well.
