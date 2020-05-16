@@ -1,7 +1,8 @@
 # General
    * **CALLSIGN:** You can display your callsign on the OSD.
    * **TIMER:** A Timer that supports 3 different modes can be displayed on the OSD. It is activated when the quad is armed.
-   * **CRSF tx power:** Crossfire users only (using FCs running KISS firmware): Displays the tx power of your CRSF TX.
+   * **CRSF PWR:** Crossfire users only (using FCs running KISS firmware): Displays the tx power of your CRSF TX.
+   * **CRSF LINK:** Crossfire users only (using FCs running KISS firmware): Displays SNR and RSSI for each Antenna on your CRSF RX (Diversity RX module will display two RSSI values).
    * **RSSI:** RSSI of your Radio can be displayed. Please refer to the [RSSI section](https://github.com/ImpulseRC/OSD/wiki/Firmware:-RSSI) how to setup RSSI.
    * **THROTTLE:** This will display the throttle your radio is currently at from 0% to 100%.
    * **STICK OVERLAY:** Displays your stick movements in two squares next to each other. Note: Only available on newer OSD hardware such as Apex OSD and Wolf V3.
