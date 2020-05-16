@@ -9,7 +9,7 @@
 # Power
    * **VOLTAGE:** The overall voltage of your connected Lipo.
    * **CELL VOLT.:** ImpulseOSD detects what type of battery has been connected based on the overall voltage and then divides the overall voltage by the type of battery. For e.g. 4S: Cell Voltage = Lipo Voltage / 4. **NOTE:** This does not measure the voltage of each individual cell!!!
-   * **V CAPACITY:** ImpulseOSD tries to measure the remaining capacity based on the voltage of your battery. **NOTE:** This is not as reliable as monitoring mAh and should only be used for long range flights with low amperage draw or as a backup to mAh.
+   * **V CAPACITY:** ImpulseOSD tries to measure the remaining capacity based on the voltage of your battery. **NOTE:** This is not as reliable as monitoring mAh and should only be used as a backup to mAh.
    * **AMPS:** The current amperage consumed.
    * **MAH:** The current mAh consumed.
    * **WATTMETER:** Watts is the true measurement for how much power is being generated. Not amps.
