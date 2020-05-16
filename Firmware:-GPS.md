@@ -92,3 +92,5 @@ We strongly recommend covering the barometer with open cell foam - the same foam
 * MS5611
 
 The Barometer hardware must be connected to the i2c pads SCL and SDA like the Magnetometer. Since i2c is a bus, you can connect a Barometer and Magnetometer at the same time!
+
+There is no need to calibrate the Barometer or change any settings. You just connect it and it replaces the altitude reading and temperature reading with its sensors.
