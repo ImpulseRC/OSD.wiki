@@ -9,13 +9,13 @@ It is not necessary to use a magnetometer for the home arrow or compass directio
 
 **Attention CRSF/SBUS users:** If you are not using a KISS or BF FC it is not recommended to use a Magnetometer. The tilt correction won't work (since we cannot get the accelerometer data from the FC) so the mag will only display the correct heading if it is level to the ground. 
 
-# Mounting your GPS module
-We recommend to mount the GPS on top of your GoPro mount or on top of your GoPro with the cables coming out in the back. You can also mount the module in the back of your back 180 degrees rotated, however that will require a change in the GPS configuration mentioned below.
+# Mounting your GPS/Mag module
+We recommend to mount the GPS/Mag module so the arrow or notch on the module points towards forward flying movement. You can also mount the module 90 or 180 degrees rotated, however that will require a change in the GPS configuration mentioned below.
 
 # GPS configuration
 It should not be necessary to configure anything if you mounted your GPS module as suggested.
 
-Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS** and then **MAGNETOMETER**
    * **COMPASS FLIP:** If your arrow is pointing away from you, try turning the compass flip on.
    * **ALTITUDE MODE:** Altitude can be displayed relative to your home position(default) or sea level.
    * **GPS COORDINATES:** You can choose between decimal(default) or DMS GPS coordinate display.
