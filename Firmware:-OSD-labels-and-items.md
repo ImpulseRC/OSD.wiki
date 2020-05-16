@@ -22,7 +22,7 @@
 
 # GPS
    * **ALTITUDE:** Altitude relative to home position (default) or relative to sea level. Note: When using a Barometer it will always display relative altitude.
-   * **SPEED:** Current speed of your quad.
+   * **SPEED:** Current speed of your quad. By default it will display the 2D speed measured by the GPS. You can activate the 3D speed option in the GPS options.
    * **EFFICIENCY:** Efficiency is calculated as follows: Speed / Amps = Efficiency. The more speed you have with the least amount of amps the higher your Efficiency will be.
    * **HOME ARROW:** An arrow pointing to your home (=take off) position along with a distance measurement. The arrow will keep spinning if the home position is not set yet. The GPS needs to find at least 6 satellites for the home position to initialize. Once the home position is found, the spinning arrow will vanish and you will only see the home icon. Once you arm and fly away from yourself about 10 meters it will start displaying an arrow and the distance to your home position.
    * **COMPASS:** A compass showing N, S, E, W etc. On newer ImpulseOSD hardware (Wolf V3 and ApexOSD) it will display a graphical compass. You can switch back to the simple compass by turning the compass icon off.
