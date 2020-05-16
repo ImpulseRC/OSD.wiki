@@ -91,4 +91,4 @@ We strongly recommend covering the barometer with open cell foam - the same foam
 * BMP388
 * MS5611
 
-The Barometer hardware must be connected to the i2c pads SDL and SDA like the Magnetometer. Since i2c is a bus, you can connect a Barometer and Magnetometer at the same time!
+The Barometer hardware must be connected to the i2c pads SCL and SDA like the Magnetometer. Since i2c is a bus, you can connect a Barometer and Magnetometer at the same time!
