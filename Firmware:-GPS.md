@@ -1,5 +1,5 @@
 # Introduction
-ImpulseOSD supports Ublox M8N based GPS modules. There is no need to configure anything in the GPS since it is auto configured by ImpulseOSD during plug-in.
+ImpulseOSD supports Ublox M8N and also the faster M8Q based GPS modules. There is no need to configure anything in the GPS since it is auto configured by ImpulseOSD during plug-in.
 
 Betaflight users please make sure you read the GPS section [here](https://github.com/ImpulseRC/OSD/wiki/Betaflight-and-ImpulseOSD:-Please-read!!!).
 
@@ -78,3 +78,16 @@ On the bottom of the screen it will show the current heading under **COMPASS RAW
 Once you have aligned the magnetometer, turn your quad to a different heading and double check again with your reference compass.
 
 If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.** That will drastically speed up your home arrow. Fly around yourself in close range and double check if your home arrow points towards home. If your home arrow points correctly home in all situations then you can activate the **TRUST MAG RTH** setting - then KISS/BF can take advantage of the mag data as well.
+
+# Barometer support
+With ImpulseOSD V79.23 and higher Barometer support was introduced. Using a Barometer is completely optional. Here are the benefits of using a Barometer:
+
+* Smoother and more reactive altitude measurement vs. using GPS data
+* More precise 3D speed calculation
+* Smoother RTH experience
+
+We strongly recommend covering the barometer with open cell foam - the same foam that is used for covering microphones. This will greatly reduce the effect of wind or prop wash affecting the reading from the Barometer. The following (external) Barometer hardware is supported:
+
+* BMP388
+* MS5611
+
