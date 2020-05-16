@@ -5,6 +5,7 @@
    * **RSSI:** RSSI of your Radio can be displayed. Please refer to the [RSSI section](https://github.com/ImpulseRC/OSD/wiki/Firmware:-RSSI) how to setup RSSI.
    * **THROTTLE:** This will display the throttle your radio is currently at from 0% to 100%.
    * **STICK OVERLAY:** Displays your stick movements in two squares next to each other. Note: Only available on newer OSD hardware such as Apex OSD and Wolf V3.
+   * **TEMPERATURE:** This label will display the MCU temperature which is quite a bit higher than the ambient temperature. If you have a Barometer connected it will display the ambient temperature measured by the Barometer and the MCU icon will not be displayed.
 
 # Power
    * **VOLTAGE:** The overall voltage of your connected Lipo.
@@ -26,6 +27,7 @@
    * **COMPASS:** A compass showing N, S, E, W etc.
    * **SATELLITES:** The amount of satellites the GPS is currently communicating with. It should communicate with at least 6 satellites for a good position lock.
    * **GPS POS.:** Your current GPS coordinates.
+   * **GPS TIME:** The current time received by the GPS.
 
 # ESC data
    * **ESC RPM:** The rpm of your motor connected to that particular ESC. Assumes a 14 pole motor (standard in mini quad industry).
