@@ -21,7 +21,7 @@
    * **VTX CHAN.:** The current band/channel the VTX is set at.
 
 # GPS
-   * **ALTITUDE:** Altitude relative to home position (default) or relative to sea level.
+   * **ALTITUDE:** Altitude relative to home position (default) or relative to sea level. Note: When using a Barometer it will always display relative altitude.
    * **SPEED:** Current speed of your quad.
    * **EFFICIENCY:** Efficiency is calculated as follows: Speed / Amps = Efficiency. The more speed you have with the least amount of amps the higher your Efficiency will be.
    * **HOME ARROW:** An arrow pointing to your home (=take off) position along with a distance measurement. The arrow will keep spinning if the home position is not set yet. The GPS needs to find at least 6 satellites for the home position to initialize. Once the home position is found, the spinning arrow will vanish and you will only see the home icon. Once you arm and fly away from yourself about 10 meters it will start displaying an arrow and the distance to your home position.
