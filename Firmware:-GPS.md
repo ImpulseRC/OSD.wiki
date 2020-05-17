@@ -11,6 +11,7 @@ It is not necessary to use a magnetometer for the home arrow or compass directio
 
 # Mounting your GPS/Mag module
 If you only want to use GPS you can mount the module anywhere you like as long as it is not obstructed to the sky while flying or sitting on the ground.
+
 For Magnetometer use we recommend mounting the module so the arrow or notch on the module points towards forward flying movement. You can also mount the module 90 or 180 degrees rotated, however that will require a change in the Magnetometer configuration further below.
 
 # GPS configuration
