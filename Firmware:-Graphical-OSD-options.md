@@ -18,6 +18,9 @@ This is very simple: Every pixel that is white will turn black - and vice versa.
 # Background
 On very sunny days or bright backgrounds it can be hard to read the OSD, depending on the Font you are using. You can turn on a black background so you can read easier.
 
+# Flight Path
+The Flight Path feature records the GPS data in the background and displays the flight path on page 4 of the statistics screen. It is fully interactive, you can use roll and yaw to navigate through your flight path. Holding yaw right and roll left for a few seconds saves the flight path to the OSD. Once you saved your flight path you can read it with the GUI in a KMZ file which is readable in Google Earth!
+
 # Graphical OSD menu
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **ADVANCED DISPLAY** and then **GRAPHICAL OSD**.
    * **WHITE LEVEL:** Increase/decrease the intensity of the white pixels in your OSD.
