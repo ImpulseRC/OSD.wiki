@@ -17,15 +17,32 @@ For Magnetometer use we recommend mounting the module so the arrow or notch on t
 # GPS configuration
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**
+   * **DISPLAY RELATED** Configures look and feel of GPS data displayed.
+   * **REPLAY SETUP** Configures the Replay Arrow/GoPro Finder.
+   * **ADVANCED** Advanced GPS settings. Please do not change any of these settings if you have a M8N GPS (for M8Q only!!!).
+   * **MAGNETOMETER** Configuration and calibration of your magnetometer.
+   * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
+   * **BACK:** Go back to Config Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
+
+# GPS Display Related configuration
+
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **DISPLAY RELATED**
    * **ALTITUDE MODE:** Altitude can be displayed relative to your home position(default) or sea level.
    * **GPS COORDINATES:** You can choose between decimal(default) or DMS GPS coordinate display.
    * **COORD. SPACE:** GPS coordinates can be displayed in two or one lines - depending on your desired OSD layout.
    * **3D SPEED:** This will convert the 2D speed measured by the GPS into 3D if you are doing e.g. a long dive off a mountain.
    * **TIME ZONE:** The time zone you are in - usually set by the Windows GUI.
    * **TIME FORMAT:** 24h or 12h (AM/PM) format.
-   * **ADVANCED** Advanced GPS settings. Please do not change any of these settings if you have a M8N GPS (for M8Q only!!!).
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
-   * **BACK:** Go back to Config Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
+   * **BACK:** Go back to GPS Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
+
+# Replay arrow/GoPro Finder configuration
+
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **REPLAY SETUP**
+   * **REPLAY AUX:** AUX channel to activate the Replay arrow (AUX1-AUX7).
+   * **REPLAY RANGE:** Switch range that will activate the Replay arrow.
+   * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
+   * **BACK:** Go back to GPS Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
 # GPS Advanced configuration
 **NOTE: Do not mess with these settings if you have a M8N GPS. These are only intended for M8Q users! If you are flying in an area without SBAS support you can try turning it off (also on M8N). Do not change the satellite setting on a M8N module - that can lead to unstable results during RTH!**
