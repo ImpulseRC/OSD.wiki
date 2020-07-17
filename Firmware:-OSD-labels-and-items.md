@@ -29,6 +29,7 @@
    * **SATELLITES:** The amount of satellites the GPS is currently communicating with. It should communicate with at least 6 satellites for a good position lock.
    * **GPS POS.:** Your current GPS coordinates.
    * **GPS TIME:** The current time received by the GPS.
+   * **REPLAY ARROW** AKA **GOPRO FINDER:** Displays an arrow that let's you re-trace your previous flight path using the recorded GPS data. Can also be used to find your lost GoPro.
 
 # ESC data
    * **ESC RPM:** The rpm of your motor connected to that particular ESC. Assumes a 14 pole motor (standard in mini quad industry).
