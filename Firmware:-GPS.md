@@ -38,6 +38,8 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
 
 # Replay arrow/GoPro Finder configuration
 
+The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch.
+
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **REPLAY SETUP**
    * **REPLAY AUX:** AUX channel to activate the Replay arrow (AUX1-AUX7).
    * **REPLAY RANGE:** Switch range that will activate the Replay arrow.
@@ -113,3 +115,7 @@ We strongly recommend covering the barometer with open cell foam - the same foam
 The Barometer hardware must be connected to the i2c pads SCL and SDA like the Magnetometer. Since i2c is a bus, you can connect a Barometer and Magnetometer at the same time!
 
 There is no need to calibrate the Barometer or change any settings. You just connect it and it replaces the altitude reading and temperature reading with its sensor readings.
+
+# GoPro Finder How-To
+Using a well calibrated Magnetometer is strongly recommended for this feature. 
+
