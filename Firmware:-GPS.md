@@ -3,7 +3,7 @@ ImpulseOSD supports Ublox M8N and also the faster M8Q based GPS modules. There i
 
 Betaflight users please make sure you read the GPS section [here](https://github.com/ImpulseRC/OSD/wiki/Betaflight-and-ImpulseOSD:-Please-read!!!).
 
-**Magnetometer is completely optional**
+**Magnetometer is completely optional - but recommended for GoPro Finder**
 
 It is not necessary to use a magnetometer for the home arrow or compass direction to work. With ImpulseOSD V39.12 or higher you have the option to "Trust" your magnetometer - in that case it will always use the mag data which results in a faster and smoother home arrow! Only activate the "Trust" option if you are 100% sure your magnetometer works correctly! Using a magnetometer involves several steps of manual calibration for it to work correctly. We strongly advise not to use a magnetometer if you are a beginner or this already sounds too complicated for you.
 
