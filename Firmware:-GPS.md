@@ -38,7 +38,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
 
 # Replay arrow/GoPro Finder configuration
 
-The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch.
+The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch. How to setup/use the GoPro Finder feature, please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS#gopro-finder-how-to)
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **REPLAY SETUP**
    * **REPLAY AUX:** AUX channel to activate the Replay arrow (AUX1-AUX7).
@@ -117,5 +117,26 @@ The Barometer hardware must be connected to the i2c pads SCL and SDA like the Ma
 There is no need to calibrate the Barometer or change any settings. You just connect it and it replaces the altitude reading and temperature reading with its sensor readings.
 
 # GoPro Finder How-To
-Using a well calibrated Magnetometer is strongly recommended for this feature. 
+**Using a well calibrated Magnetometer is strongly recommended for this feature. **
+Make sure you have the Replay Arrow turned on as an OSD label and configured an AUX switch and range for it. We also strongly recommend having PIT BOOT set up so your VTX stays nice and cool while you are walking around with the quad in your hand trying to find your lost GoPro.
 
+**Apex OSD and Wolf V3 users please read here:**
+
+1. DO NOT UNPLUG YOUR LIPO YET!!!
+2. Save your flight path in the statistics screens on page 4 (hold yaw left and roll right at the same time until it says FLIGHT PATH SAVED on the OSD)
+3. Unplug Lipo
+4. Please, please take off your props!!! ImpulseRC will not take any responsibility for personal injury due to using the GoPro Finder! YOU HAVE BEEN WARNED!
+5. Plug (fresh) Lipo back in, flip AUX switch for Replay arrow.
+6. Mount FPV watch - if you have one - on quad
+7. Follow the directions of the arrow. Works best if one holds the quad following the arrow and a few friends search the area around it.
+
+**Wolf V1 and V2 users please read here:**
+
+This feature is not officially supported by ImpulseRC on Wolf V1 and V2. It is unsafe, since the flight path cannot be stored (not enough space on MCU) and will be lost if you unplug your battery. So you will have to take the props off while the quad is plugged in or walk around with a powered quad with props on which is very dangerous. **YOU HAVE BEEN WARNED!**
+
+If you choose to ignore our warning, you can try the following at your own risk:
+
+1. DO NOT UNPLUG YOUR LIPO!!!
+2. Flip AUX switch for Replay arrow.
+3. The Wolf V1 and V2 only support a small arrow, so keep watching in your goggles by taking them on and off where you need to go next.
+4. Follow the directions of the arrow. Works best if one holds the quad following the arrow and a few friends search the area around it.
