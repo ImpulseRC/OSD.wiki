@@ -117,7 +117,8 @@ The Barometer hardware must be connected to the i2c pads SCL and SDA like the Ma
 There is no need to calibrate the Barometer or change any settings. You just connect it and it replaces the altitude reading and temperature reading with its sensor readings.
 
 # GoPro Finder How-To
-**Using a well calibrated Magnetometer is strongly recommended for this feature. **
+**Using a well calibrated Magnetometer is strongly recommended for this feature.**
+
 Make sure you have the Replay Arrow turned on as an OSD label and configured an AUX switch and range for it. We also strongly recommend having PIT BOOT set up so your VTX stays nice and cool while you are walking around with the quad in your hand trying to find your lost GoPro.
 
 **Apex OSD and Wolf V3 users please read here:**
