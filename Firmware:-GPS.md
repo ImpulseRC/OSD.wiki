@@ -110,7 +110,7 @@ With ImpulseOSD V79.23 and higher Barometer support was introduced. Using a Baro
 We strongly recommend covering the barometer with open cell foam - the same foam that is used for covering microphones. This will greatly reduce the effect of wind or prop wash affecting the reading from the Barometer. The following (external) Barometer hardware is supported:
 
 * BMP388
-* MS5611
+* MS5611 (V84.25 and above)
 
 The Barometer hardware must be connected to the i2c pads SCL and SDA like the Magnetometer. Since i2c is a bus, you can connect a Barometer and Magnetometer at the same time!
 
