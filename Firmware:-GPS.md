@@ -38,7 +38,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
 
 # Replay arrow/GoPro Finder configuration
 
-The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch. How to setup/use the GoPro Finder feature, please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS#gopro-finder-how-to)
+V84.25 and above: The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch. How to setup/use the GoPro Finder feature, please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS#gopro-finder-how-to)
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **REPLAY SETUP**
    * **REPLAY AUX:** AUX channel to activate the Replay arrow (AUX1-AUX7).
@@ -116,7 +116,7 @@ The Barometer hardware must be connected to the i2c pads SCL and SDA like the Ma
 
 There is no need to calibrate the Barometer or change any settings. You just connect it and it replaces the altitude reading and temperature reading with its sensor readings.
 
-# GoPro Finder How-To
+# GoPro Finder How-To (V84.25 and above)
 **Using a well calibrated Magnetometer is strongly recommended for this feature.**
 
 Make sure you have the Replay Arrow turned on as an OSD label and configured an AUX switch and range for it. We also strongly recommend having PIT BOOT set up so your VTX stays nice and cool while you are walking around with the quad in your hand trying to find your lost GoPro.
