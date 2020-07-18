@@ -126,7 +126,7 @@ Make sure you have the Replay Arrow turned on as an OSD label and configured an 
 1. DO NOT UNPLUG YOUR LIPO YET!!!
 2. Save your flight path in the statistics screens on page 4 (hold yaw left and roll right at the same time until it says FLIGHT PATH SAVED on the OSD)
 3. Unplug Lipo
-4. Please, please take off your props!!! ImpulseRC will not take any responsibility for personal injury due to using the GoPro Finder! YOU HAVE BEEN WARNED!
+4. **PLEASE, PLEASE take off your props!!!** ImpulseRC will not take any responsibility for personal injury due to using the GoPro Finder! YOU HAVE BEEN WARNED!
 5. Plug (fresh) Lipo back in, flip AUX switch for Replay arrow.
 6. Mount FPV watch - if you have one - on quad
 7. Follow the directions of the arrow. Works best if one holds the quad following the arrow and a few friends search the area around it.
