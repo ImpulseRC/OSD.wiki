@@ -21,6 +21,8 @@ On very sunny days or bright backgrounds it can be hard to read the OSD, dependi
 # Flight Path
 The Flight Path feature records the GPS data in the background and displays the flight path on page 4 of the statistics screen. It is fully interactive, you can use roll and yaw to navigate through your flight path. Holding yaw right and roll left for a few seconds saves the flight path to the OSD. Once you saved your flight path you can read it with the GUI in a KMZ file which is readable in Google Earth!
 
+**Note:** For the Flight Path Export via the Windows GUI please configure your camera angle in the Camera menu (default: 30 degrees). Without knowing the camera angle, the resulting FPV tour in the exported KMZ file may look at the ground (or at the sky).
+
 # Graphical OSD menu
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP**, then **ADVANCED DISPLAY** and then **GRAPHICAL OSD**.
    * **WHITE LEVEL:** Increase/decrease the intensity of the white pixels in your OSD.
