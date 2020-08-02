@@ -85,7 +85,9 @@ Given that KISS flight controllers have no native GPS support you should connect
 
 For Betaflight boards you can connect the GPS either directly to the PDB or to your flight controller. The Wolf PDB will intelligently detect your configuration and display GPS data as usual. If you are not using any specific GPS enabled flight modes we strongly recommend that you connect the GPS to your PDB, this will enable the best performance of the OSD features as well as remove any extra processing load from your flight controller.
 
-The Wolf PDB also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working without a Magnetometer connected.
+The Wolf PDB also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working without a Magnetometer connected (for some features it is recommended).
+
+Barometers are also supported. A Barometer will give you more responsive and accurate altitude measurements (vs. the GPS) and also give you a temperature reading you can display in the OSD.
 
 ## LEDs (green and red) on WolfPDB
 The WolfPDB has two status LEDs. The green LED is directly connected to the 5V power and should always be lit when a lipo is connected.
