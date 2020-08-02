@@ -81,7 +81,9 @@ The Apex OSD has a comprehensive set of GPS enabled features that work across bo
 
 You can connect the GPS either directly to the Apex OSD or to your flight controller (KISS only on newer FW versions). ImpulseOSD will intelligently detect your configuration and display GPS data as usual. However we strongly recommend that you connect the GPS to the Apex OSD, this will enable the best performance of the OSD features as well as remove any extra processing load from your flight controller. GPS data will be served to the flight controller automatically so you can see the GPS information in your radio or use GPS rescue features.
 
-The Apex OSD also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working without a Magnetometer connected.
+The Apex OSD also supports GPS devices with an included Magnetometer. In certain situations this should give a more accurate and responsive home arrow and compass display, however all GPS related features are fully working without a Magnetometer connected (for some features it is recommended).
+
+Barometers are also supported. A Barometer will give you more responsive and accurate altitude measurements (vs. the GPS) and also give you a temperature reading you can display in the OSD.
 
 ## LEDs (green and red) on Apex OSD
 The Apex OSD has two status LEDs. The green LED is directly connected to the 5V power and should always be lit when a Lipo is connected.
