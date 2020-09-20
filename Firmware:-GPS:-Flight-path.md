@@ -1,0 +1,35 @@
+# Flight path
+
+V84.25 and above: ImpulseOSD will record your flight path which you can view after you land and also save to your device. Using the Windows GUI, you can download the Flight path and save it to a .KMZ file which can be loaded into Google Earth Pro - so you can check out where you have been flying at home. For the Flight path feature to work you must have the Statistics turned on (or hidden), since it shows on page 4 of the Statistics screen. Please read here how to activate the statistics feature.
+
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **REPLAY SETUP**
+   * **REPLAY AUX:** AUX channel to activate the Replay arrow (AUX1-AUX7).
+   * **REPLAY RANGE:** Switch range that will activate the Replay arrow.
+   * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
+   * **BACK:** Go back to GPS Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
+
+# GoPro Finder How-To (V84.25 and above)
+**Using a well calibrated Magnetometer is strongly recommended for this feature.**
+
+Make sure you have the Replay Arrow turned on as an OSD label and configured an AUX switch and range for it. We also strongly recommend having PIT BOOT set up so your VTX stays nice and cool while you are walking around with the quad in your hand trying to find your lost GoPro.
+
+**Apex OSD and Wolf V3 users please read here:**
+
+1. DO NOT UNPLUG YOUR LIPO YET!!!
+2. Save your flight path in the statistics screens on page 4 (hold yaw left and roll right at the same time until it says FLIGHT PATH SAVED on the OSD)
+3. Unplug Lipo
+4. **PLEASE, PLEASE take off your props!!!** ImpulseRC will not take any responsibility for personal injury due to using the GoPro Finder! YOU HAVE BEEN WARNED!
+5. Plug (fresh) Lipo back in, flip AUX switch for Replay arrow.
+6. Mount FPV watch - if you have one - on quad
+7. Follow the directions of the arrow. Works best if one holds the quad following the arrow and a few friends search the area around it.
+
+**Wolf V1 and V2 users please read here:**
+
+This feature is not officially supported by ImpulseRC on Wolf V1 and V2. It is unsafe, since the flight path cannot be stored (not enough space on MCU) and will be lost if you unplug your battery. So you will have to take the props off while the quad is plugged in or walk around with a powered quad with props on which is very dangerous. **YOU HAVE BEEN WARNED!**
+
+If you choose to ignore our warning, you can try the following at your own risk:
+
+1. DO NOT UNPLUG YOUR LIPO!!!
+2. Flip AUX switch for Replay arrow.
+3. The Wolf V1 and V2 only support a small arrow, so keep watching in your goggles by taking them on and off where you need to go next.
+4. Follow the directions of the arrow. Works best if one holds the quad following the arrow and a few friends search the area around it.
