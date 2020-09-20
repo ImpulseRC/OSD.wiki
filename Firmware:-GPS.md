@@ -18,7 +18,7 @@ For Magnetometer use we recommend mounting the module so the arrow or notch on t
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**
    * **DISPLAY RELATED** Configures look and feel of GPS data displayed.
-   * **REPLAY SETUP** Configures the Replay Arrow/GoPro Finder.
+   * **REPLAY SETUP** Configures the Replay Arrow/GoPro Finder. For more information read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS:-Replay-arrow--and-GoPro-finder).
    * **ADVANCED** Advanced GPS settings. Please do not change any of these settings if you have a M8N GPS (for M8Q only!!!).
    * **MAGNETOMETER** Configuration and calibration of your magnetometer. Please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer).
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
