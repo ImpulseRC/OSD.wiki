@@ -7,9 +7,9 @@ Please note that WolfPDB V1/2 have limited support for this feature and have not
 **Apex OSD and Wolf V3 users please read here:**
 
 1. DO NOT UNPLUG YOUR LIPO AFTER YOU LAND!!!
-2. Go to page 4 of the statistics screen. You can print the flight path on the OSD by moving the sticks as per the instructions on the OSD.
-2. Save your flight path in the statistics screens on page 4 (hold yaw left and roll right at the same time until it says FLIGHT PATH SAVED on the OSD)
-3. Now the flight path is saved to the device and you can read it at home with the Windows GUI
+2. Go to page 4 of the statistics screen. You can show the flight path on the OSD by moving the sticks as per the instructions on the OSD if you want.
+2. Save your flight path in the statistics screens on page 4 (hold yaw left and roll right at the same time until it says FLIGHT PATH SAVED on the OSD).
+3. Now the flight path is saved to the device and you can read it at home with the Windows GUI.
 4. In the Windows GUI simply click on the "Flight path" button on the bottom right - a progress bar will open and you will be prompted to save a .KMZ file once the download is finished.
 5. Download and install Google Earth Pro. Open the .KMZ file.
 
