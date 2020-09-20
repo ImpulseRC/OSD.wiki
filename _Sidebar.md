@@ -21,7 +21,7 @@ Firmware <br />
 * **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[GPS Advanced features](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS-Advanced-features)**
 * **[Magnetometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer)**
-* **[Barometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
+* **[Barometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Barometer)**
 * **[LED strip](https://github.com/ImpulseRC/OSD/wiki/Firmware:-LED-strip)**
 * **[Advanced display](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced-display)**
 * **[Graphical OSD](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Graphical-OSD-options)**
