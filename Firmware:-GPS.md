@@ -100,21 +100,6 @@ Once you have aligned the magnetometer, turn your quad to a different heading an
 
 If you are sure that the magnetometer shows the right direction even if you tilt your quad slightly and point it in different directions - you can activate the option **TRUST MAGNET.** That will drastically speed up your home arrow. Fly around yourself in close range and double check if your home arrow points towards home. If your home arrow points correctly home in all situations then you can activate the **TRUST MAG RTH** setting - then KISS/BF can take advantage of the mag data as well.
 
-# Barometer support
-With ImpulseOSD V79.23 and higher Barometer support was introduced. Using a Barometer is completely optional. Here are the benefits of using a Barometer:
-
-* Smoother and more reactive altitude measurement vs. using GPS data
-* More precise 3D speed calculation
-* Smoother RTH experience
-
-We strongly recommend covering the barometer with open cell foam - the same foam that is used for covering microphones. This will greatly reduce the effect of wind or prop wash affecting the reading from the Barometer. The following (external) Barometer hardware is supported:
-
-* BMP388
-* MS5611 (V84.25 and above)
-
-The Barometer hardware must be connected to the i2c pads SCL and SDA like the Magnetometer. Since i2c is a bus, you can connect a Barometer and Magnetometer at the same time!
-
-There is no need to calibrate the Barometer or change any settings. You just connect it and it replaces the altitude reading and temperature reading with its sensor readings.
 
 # GoPro Finder How-To (V84.25 and above)
 **Using a well calibrated Magnetometer is strongly recommended for this feature.**
