@@ -1,6 +1,8 @@
 # Replay arrow/GoPro Finder configuration
 
-V84.25 and above: The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch. How to setup/use the GoPro Finder feature, please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS#gopro-finder-how-to)
+V84.25 and above: The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch.
+
+# Replay arrow/GoPro Finder setup
 
 Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **REPLAY SETUP**
    * **REPLAY AUX:** AUX channel to activate the Replay arrow (AUX1-AUX7).
