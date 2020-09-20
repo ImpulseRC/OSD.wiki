@@ -1,6 +1,8 @@
 # Replay arrow/GoPro Finder configuration
 
-V84.25 and above: The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch.
+V84.25 and above: The Replay arrow/GoPro Finder can be activated AFTER you fly or you have a previously stored flight path. The arrow will point to the next recorded point within the flight path. 
+
+On graphical OSDs like the WolfPDB V3 and ApexOSD the arrow turns into a huge arrow filling the entire screen, so it can be easily identified on an FPV watch - of course only while the quad is disarmed.
 
 # Replay arrow/GoPro Finder setup
 
