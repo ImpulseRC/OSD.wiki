@@ -20,7 +20,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **DISPLAY RELATED** Configures look and feel of GPS data displayed.
    * **REPLAY SETUP** Configures the Replay Arrow/GoPro Finder.
    * **ADVANCED** Advanced GPS settings. Please do not change any of these settings if you have a M8N GPS (for M8Q only!!!).
-   * **MAGNETOMETER** Configuration and calibration of your magnetometer.
+   * **MAGNETOMETER** Configuration and calibration of your magnetometer. Please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer).
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
    * **BACK:** Go back to Config Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
