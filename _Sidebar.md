@@ -20,7 +20,7 @@ Firmware <br />
 * **[Camera control](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Camera-control)**
 * **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[GPS Advanced features](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
-* **[Magnetometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
+* **[Magnetometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer)**
 * **[Barometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[LED strip](https://github.com/ImpulseRC/OSD/wiki/Firmware:-LED-strip)**
 * **[Advanced display](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Advanced-display)**
