@@ -33,6 +33,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **3D SPEED:** This will convert the 2D speed measured by the GPS into 3D if you are doing e.g. a long dive off a mountain.
    * **TIME ZONE:** The time zone you are in - usually set by the Windows GUI.
    * **TIME FORMAT:** 24h or 12h (AM/PM) format.
+   * **ARROW SIZE:** Small or medium size arrow for the home, waypoint and replay arrows. The medium size arrow is more accurate. 
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
    * **BACK:** Go back to GPS Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
