@@ -1,28 +1,19 @@
 # Waypoints
 
-V90.27 and above: ImpulseOSD will record your flight path which you can view after you land and also save to your device. Using the Windows GUI, you can download the Flight path and save it to a .KMZ file which can be loaded into Google Earth Pro - so you can check out where you have been flying at home. For the Flight path feature to work you must have the Statistics turned on (or hidden), since it shows on page 4 of the Statistics screen. Please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Basic-setup) how to activate the statistics feature.
+V90.27 and above: You can define up to 20 waypoints. Similar to the home arrow, you will get a waypoint arrow that shows you the direction, distance (and optionally altitude) difference to the next waypoint. Once you have reached a waypoint, ImpulseOSD will cycle to the next waypoint going from waypoint 1, to waypoint 2, etc. When you have reached the last waypoint it will start with the first waypoint again.
 
-Please note that WolfPDB V1/2 have limited support for this feature and have not been well tested.
+**Note:** You need to turn the waypoint label on. If there are no waypoints configured, the waypoint arrow will also not show!
 
-**Apex OSD and Wolf V3 users please read here:**
+# Waypoint setup
 
-1. DO NOT UNPLUG YOUR LIPO AFTER YOU LAND!!!
-2. Go to page 4 of the statistics screen. You can show the flight path on the OSD by moving the sticks as per the instructions on the OSD if you want.
-2. Save your flight path in the statistics screens on page 4 (hold yaw left and roll right at the same time until it says FLIGHT PATH SAVED on the OSD).
-3. Now the flight path is saved to the device and you can read it at home with the Windows GUI.
-4. In the Windows GUI simply click on the "Flight path" button on the bottom right - a progress bar will open and you will be prompted to save a .KMZ file once the download is finished.
-5. Download and install Google Earth Pro. Open the .KMZ file.
-
-
-**Wolf V1 and V2 users please read here:**
-
-This feature is not officially supported by ImpulseRC on Wolf V1 and V2. The flight path cannot be stored (not enough space on MCU) and will be lost if you unplug your battery. So you will have to download the flightpath immediately from the device after you land with a laptop and the Windows GUI in the field.
-
-1. DO NOT UNPLUG YOUR LIPO!!!
-2. In the Windows GUI simply click on the "Flight path" button on the bottom right - a progress bar will open and you will be prompted to save a .KMZ file once the download is finished.
-3. Download and install Google Earth Pro. Open the .KMZ file.
-
-
-**Google Earth Pro**
-
-Google Earth will show your flight path with some place marks for your home location, the furthest point from home and the highest point above sea level you have flown. You can also double click on the tour and you can replay your flight in Google Earth. Note: If you e.g. only look at the ground or the sky on the tour, go back in the ImpulseOSD GUI and adjust your camera angle and save .KMZ file again - that will correct the camera angle in Google Earth.
+Enter the menu (yaw left while disarmed for more than two seconds), go to **SETUP** and then **GPS**, then **WAYPOINTS**
+   * **WP MIN DISTANCE:** The minimum distance to the next waypoint before it cycles to the next waypoint.
+   * **WAYPOINT NUMBER:** Select the waypoint you want to configure. Note that you must start with Waypoint 1 and consecutively configure the next ones - do not leave gaps otherwise they will be ignored!
+   * **WAYPOINT ACTIVE:** Turn the selected waypoint ON or OFF. Note: If you turn a waypoint off, all the following waypoints will be ignored. If you turn waypoint 1 off the waypoint label will not show at all!
+   * **LATITUDE:** The latitude for the selected waypoint. For waypoint 1 it will suggest your home coordinates as default. For the following waypoints it will suggest the waypoint coordinates of the previous waypoint.
+   * **LONGITUDE:** The longitude for the selected waypoint. For waypoint 1 it will suggest your home coordinates as default. For the following waypoints it will suggest the waypoint coordinates of the previous waypoint.
+   * **ALT ACTIVE:** Turn this ON/OFF if you wish to use an optional altitude for your waypoint.
+   * **ALTITUDE:** Optional altitude you can enter for your waypoint. This will add an additional arrow to our waypoint label pointing up or down depending on the current altitude difference. Note that you must use altitudes relative to sea level!
+   * **CLEAR ALL:** Delete all waypoints.
+   * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
+   * **BACK:** Go back to GPS Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
