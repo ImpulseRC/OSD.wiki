@@ -21,6 +21,7 @@ Firmware <br />
 * **[GPS](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS)**
 * **[GPS: Flight path](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS:-Flight-path)**
 * **[GPS: Replay arrow / GoPro finder](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS:-Replay-arrow--and-GoPro-finder)**
+* **[GPS: Waypoints](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS:-Waypoints)**
 * **[Magnetometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer)**
 * **[Barometer](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Barometer)**
 * **[LED strip](https://github.com/ImpulseRC/OSD/wiki/Firmware:-LED-strip)**
