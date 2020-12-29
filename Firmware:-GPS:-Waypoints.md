@@ -2,6 +2,8 @@
 
 V90.27 and above: You can define up to 20 waypoints. Similar to the home arrow, you will get a waypoint arrow that shows you the direction, distance (and optionally altitude) difference to the next waypoint. Once you have reached a waypoint, ImpulseOSD will cycle to the next waypoint going from waypoint 1, to waypoint 2, etc. When you have reached the last waypoint it will start with the first waypoint again.
 
+You can always use the OSD to enter the waypoints, but the most comfortable way is using the Windows GUI. Use e.g. Google Maps to find the coordinates you wish to enter as waypoints and copy/paste them in the latitude/longitude fields in the GUI. Note that you must start with Waypoint 1 and consecutively configure the next ones - do not leave gaps otherwise they will be ignored!
+
 **Note:** You need to turn the waypoint label on. If there are no waypoints configured, the waypoint arrow will also not show!
 
 # Waypoint setup
