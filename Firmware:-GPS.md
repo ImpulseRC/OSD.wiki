@@ -21,6 +21,7 @@ Enter the menu (yaw left while disarmed for more than two seconds), go to **SETU
    * **REPLAY SETUP** Configures the Replay Arrow/GoPro Finder. For more information read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-GPS:-Replay-arrow--and-GoPro-finder).
    * **ADVANCED** Advanced GPS settings. Please do not change any of these settings if you have a M8N GPS (for M8Q only!!!).
    * **MAGNETOMETER** Configuration and calibration of your magnetometer. For more information read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer).
+   * **WAYPOINTS** You can configure up to 20 waypoints which will show similar to the home arrow on your OSD. For more information read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Magnetometer).
    * **SAVE+EXIT:** Save all changes (and also changes made in other menus except the VTX menu) and exit the menu.
    * **BACK:** Go back to Config Menu. Changes are not discarded, but they are not saved until you exit with **SAVE+EXIT** from any menu.
 
