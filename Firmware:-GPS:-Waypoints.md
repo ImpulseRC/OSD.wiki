@@ -1,6 +1,6 @@
-# Flight path
+# Waypoints
 
-V84.25 and above: ImpulseOSD will record your flight path which you can view after you land and also save to your device. Using the Windows GUI, you can download the Flight path and save it to a .KMZ file which can be loaded into Google Earth Pro - so you can check out where you have been flying at home. For the Flight path feature to work you must have the Statistics turned on (or hidden), since it shows on page 4 of the Statistics screen. Please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Basic-setup) how to activate the statistics feature.
+V90.27 and above: ImpulseOSD will record your flight path which you can view after you land and also save to your device. Using the Windows GUI, you can download the Flight path and save it to a .KMZ file which can be loaded into Google Earth Pro - so you can check out where you have been flying at home. For the Flight path feature to work you must have the Statistics turned on (or hidden), since it shows on page 4 of the Statistics screen. Please read [here](https://github.com/ImpulseRC/OSD/wiki/Firmware:-Basic-setup) how to activate the statistics feature.
 
 Please note that WolfPDB V1/2 have limited support for this feature and have not been well tested.
 
