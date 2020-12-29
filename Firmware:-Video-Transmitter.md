@@ -60,6 +60,7 @@ Select **ADVANCED** while inside the VTX menu
   * **CHAN. OVERRIDE** This is ON by default and should only be turned off if you prefer to use a Wand for your Tramp. Turning this off will prevent ImpulseOSD to override the channel set by the Wand prior.
   * **POWER OVERRIDE** ON by default, this setting is similar to CHAN. OVERRIDE and is specific to Wand users that do not want ImpulseOSD to change the power levels selected by the Wand by arming or disarming the quad.
   * **BEACON MODE** OFF by default, turn it on to turn your quad into a shiny beacon!
+  * **STICKY HIGH PWR** This is useful if you want to keep your VTX in the high power setting - after you have armed your quad ONCE. If you e.g. choose to land somewhere further away from you and disarm it will stay in the high power setting so your video stays nice and strong! Downside: If you get stuck in e.g. a tree it will roast your VTX and drain your battery.
   * **VTX STATUS** Shows various status information received by VTX telemetry. Tramp users can see the current temperature and actual power level of their VTX as well as the frequency it is transmitting at according to Telemetry data. Unify users can see the frequency and power it is configured at - according to SmartAudio data.
 
 ## LUA support
